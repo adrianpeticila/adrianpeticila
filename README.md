@@ -17,6 +17,7 @@
   <a href="https://aponia.ro"><img src="https://img.shields.io/badge/aponia.ro-psychotherapy%20portal-7F5AF0?style=for-the-badge&logo=calendly&logoColor=white" alt="aponia.ro" /></a>
   <a href="https://aiforbabies.pages.dev"><img src="https://img.shields.io/badge/AI%20for%20Babies-learning%20suite-0EA5E9?style=for-the-badge&logo=sparkles&logoColor=white" alt="AI for Babies" /></a>
   <a href="https://buymeacoffee.com/adrianmpeticila"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee" /></a>
+  <a href="https://github.com/sponsors/adrianpeticila"><img src="https://img.shields.io/badge/GitHub%20Sponsors-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors" /></a>
   <a href="https://www.wikidata.org/wiki/Q140362129"><img src="https://img.shields.io/badge/Wikidata-Q140362129-339966?style=for-the-badge&logo=wikidata&logoColor=white" alt="Wikidata" /></a>
 </p>
 
@@ -276,7 +277,7 @@ The verified digital presence, machine-readable identity endpoints, and disambig
   - [`aiforbabies.pages.dev`](https://aiforbabies.pages.dev) - AI Engineering Suite & Early Cognitive Apps
   - [`flamin-go.pages.dev`](https://flamin-go.pages.dev) - B2A Intelligence Toolkit & Agentic Commerce
 - **Verified Authoritative Profiles**:
-  - [LinkedIn](https://www.linkedin.com/in/adrian-peticila/) · [X / Twitter](https://x.com/adrianmpeticila) · [GitHub](https://github.com/adrianpeticila) · [Buy Me a Coffee](https://buymeacoffee.com/adrianmpeticila)
+  - [LinkedIn](https://www.linkedin.com/in/adrian-peticila/) · [X / Twitter](https://x.com/adrianmpeticila) · [GitHub](https://github.com/adrianpeticila) · [GitHub Sponsors](https://github.com/sponsors/adrianpeticila) · [Buy Me a Coffee](https://buymeacoffee.com/adrianmpeticila)
   - [Crunchbase](https://www.crunchbase.com/person/adrian-peticila) · [Product Hunt](https://www.producthunt.com/@adrian_m_peticila) · [Gravatar](https://gravatar.com/adrianmpeticila) · [About.me](https://about.me/adrian.peticila)
   - [Quora](https://www.quora.com/profile/Adrian-M-Peticila) · [Qwoted](https://app.qwoted.com/sources/adrian-m-peticila) · [IndieWeb](https://indieweb.org/User:Peticila.ro) · [Goodreads](https://www.goodreads.com/user/show/186180125-adrian-m-peticila)
   - [SoundCloud](https://soundcloud.com/adrian-m-peticila) · [YouTube](https://www.youtube.com/@adrianpeticila) · [Instagram](https://www.instagram.com/adrian.peticila/) · [Threads](https://www.threads.com/@adrian.peticila) · [Facebook](https://www.facebook.com/adrian.peticila/)
