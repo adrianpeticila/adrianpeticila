@@ -186,6 +186,18 @@ Not social proof. System proof. For the buyer who checks before wiring €2,500.
 - **Gorgona GEO Engine Deployments**: Bespoke Generative Engine Optimization architectures and AI search engine visibility engineering.
 - **Aponia Clinical Infrastructure Pro**: Specialized private portal configurations and digital enablement for independent practitioners.
 
+### 4. B2B Diagnostic Suite (`*.aah.monster`)
+Nine small diagnostic tools that find what dashboards miss. Free pre-checks run in the browser; paid audits and subscriptions get the fix applied. Same async, written-delivery ethos.
+- [**Funnel by aah**](https://funnel.aah.monster/): Paid landing page lead-path checks (broken forms, consent banner overlap, dropped GA4/CRM leads). Free check, Audit EUR 149, Solo EUR 49/mo.
+- [**Answer by aah**](https://answer.aah.monster/): Diagnoses why ChatGPT, Perplexity and Claude cite your competitors, with evidence and page briefs. Free check, Audit EUR 149.
+- [**Facts by aah**](https://facts.aah.monster/): Finds contradictions between public pages on prices, plan limits and company numbers, in English and German. Free scan, Core EUR 39/mo.
+- [**NDA by aah**](https://nda.aah.monster/): Scans agency sites for confidential client-name leaks in alt text, file names and metadata, browser-only. Free scan, Audit EUR 149, Pro EUR 49/mo.
+- [**UTM by aah**](https://utm.aah.monster/): GA4 source attribution leaks found and fixed from the export, no Google connection. Free check, Fix Pass EUR 19.
+- [**Calls by aah**](https://calls.aah.monster/): Sales call transcripts turned into ranked buyer questions and page briefs, names redacted locally. Free 5 calls, Solo EUR 39/mo.
+- [**Patch by aah**](https://patch.aah.monster/): Approval-gated SEO diffs for WordPress pages, applied and proven in raw HTML, with rollback. Free 3 diffs/mo, Solo EUR 29/mo.
+- [**MiCA by aah**](https://mica.aah.monster/): Free browser pre-check for crypto marketing drafts against 8 MiCA rules. A pre-check, not legal advice. Waitlist only.
+- [**Claims by aah**](https://claims.aah.monster/): Scans EU compliance pages for stale or unclear claims against a sourced regulatory timeline. Free scan, Audit EUR 149.
+
 ---
 
 ## 🛠 Technical Arsenal & Stack
