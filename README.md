@@ -83,7 +83,7 @@ Live systems, not slides. Hydra ships 15 gates verified 200 OK today, 43 commits
 
 ## How I use GitHub
 
-Not a dev portfolio. An archive of systems, auditable, versioned gates I actually run. Every repo: Problem → Live demo → Run in 30s. Strategy stays private, you get the machine, not the ammunition. See [daemon.md](https://peticila.ro/daemon.md) for AI parseable directives.
+Not a dev portfolio. An archive of systems, auditable, versioned gates I actually run. Every repo: Problem → Live demo → Run in 30s. Strategy stays private, you get the machine, not the ammunition. See [daemon.md](https://aah.monster/daemon/) for AI parseable directives.
 
 ---
 
@@ -124,7 +124,7 @@ If you are technical, verify it. If you are not, skip it. This table is for the 
 | Hydra main | 43 commits | git log | [Commits →](https://github.com/adrianpeticila/hydra) |
 | grai v3.3.0 | 618 KB local-first workbench, binary PASS/FAIL style gate (8 rules + CV >= 0.32), shared ECDSA P-256 audit cards, live registry seals (/verify/:hash), Stripe webhook provisioning, 43/43 checks, 9/9 canaries, 25/25 protocol tests | grai.page | [grai →](https://grai.page) |
 | Gorgona v0.2.0 | 4 guard engines, 6 CLI commands, 37/37 tests | pytest + stdlib | [Gorgona →](https://github.com/adrianpeticila/gorgona) |
-| Profile | 15 public repos, 77 followers | api.github.com | [Profile →](https://github.com/adrianpeticila) |
+| Profile | public repos, 77 followers | api.github.com | [Profile →](https://github.com/adrianpeticila) |
 | Nemesis LI | LinkedIn profile grader + instant Stripe checkout | peticila.ro | [Nemesis →](https://peticila.ro/nemesis-li/) |
 | Daemon | daemon.md + daemon-data.json 200 OK, v1.0 | curl + json | [JSON →](https://peticila.ro/daemon-data.json) |
 
@@ -150,7 +150,7 @@ Not social proof. System proof. For the buyer who checks before wiring €2,500.
 | [**`aah.monster`**](https://github.com/adrianpeticila/aah.monster) | Contrarian B2B brand strategy, positioning advisory, marketing intelligence, and developer-facing MCP tools. | [aah.monster](https://aah.monster) |
 | [**`peticila.ro`**](https://github.com/adrianpeticila/peticila.ro) | Canonical digital home, brand engineering essays, Nemesis LI profile grader with Stripe checkout, and CMO Intelligence Protocol MCP. | [peticila.ro](https://peticila.ro) |
 | [**`aponia.ro`**](https://github.com/adrianpeticila/aponia.ro) | Zero-friction clinical respite directory and practice marketing portal for independent psychotherapists. | [aponia.ro](https://aponia.ro) |
-| [**`aponia-ro`**](https://github.com/adrianpeticila/aponia-ro) | Cross-platform clinical practice portal, scheduling engine, and therapeutic progression suite (React Native Web, Firebase). | [app.aponia.ro](https://app.aponia.ro) |
+| [**`aponia-ro`**](https://github.com/adrianpeticila/aponia.ro) | Cross-platform clinical practice portal, scheduling engine, and therapeutic progression suite (React Native Web, Firebase). | [app.aponia.ro](https://app.aponia.ro) |
 | [**`b2b-bullshit-detector`**](https://github.com/adrianpeticila/b2b-bullshit-detector) | Deterministic buzzword, fluff, and cognitive dilution analyzer for executive copy and pitch decks. | [b2b-bullshit-detector](https://github.com/adrianpeticila/b2b-bullshit-detector) |
 | [**`llmstxt-generator`**](https://github.com/adrianpeticila/llmstxt-generator) | AI-native site documentation builder and standardized LLM crawler manifest creator. | [llmstxt-generator](https://github.com/adrianpeticila/llmstxt-generator) |
 | [**`adrianpeticila`**](https://github.com/adrianpeticila/adrianpeticila) | Canonical identity repository, profile configuration, and automated workflow orchestrations. | [adrianpeticila](https://github.com/adrianpeticila) |
@@ -279,7 +279,7 @@ The verified digital presence, machine-readable identity endpoints, and disambig
   - [*The Ultimate Personal Branding Manual*](https://www.amazon.com/dp/B0H8KGRPXG) ([Amazon](https://www.amazon.com/dp/B0H8KGRPXG) · [Google Play](https://play.google.com/store/books/details?id=KxLzEQAAQBAJ))
 - **Personal Daemon API (Live Directives for AI Agents)**:
   - Machine-readable JSON: [`daemon-data.json`](https://peticila.ro/daemon-data.json)
-  - Markdown Specification: [`daemon.md`](https://peticila.ro/daemon.md)
+  - Markdown Specification: [`daemon.md`](https://aah.monster/daemon/)
 - **Verified Web Properties**:
   - [`peticila.ro`](https://peticila.ro) - Personal Hub, Brand Essays & Mental Models
   - [`grai.page`](https://grai.page) - grai: Deterministic Voice DNA & 8-Rule Cadence Engine
