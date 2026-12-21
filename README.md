@@ -34,6 +34,7 @@
   <a href="https://hydra.peticila.ro"><img src="https://img.shields.io/badge/hydra-15%20gates-111111?style=for-the-badge&logo=github&logoColor=white" alt="hydra" /></a>
   <a href="https://www.crunchbase.com/person/adrian-peticila"><img src="https://img.shields.io/badge/Crunchbase-adrian--peticila-0288D1?style=for-the-badge&logo=crunchbase&logoColor=white" alt="Crunchbase" /></a>
   <a href="https://orcid.org/0009-0005-9601-9527"><img src="https://img.shields.io/badge/ORCID-0009--0005--9601--9527-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" /></a>
+  <a href="https://huggingface.co/AdrianMPeticila"><img src="https://img.shields.io/badge/Hugging%20Face-AdrianMPeticila-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
 </p>
 
 </div>
@@ -274,6 +275,7 @@ The verified digital presence, machine-readable identity endpoints, and disambig
 
 - **Wikidata Entity**: [`Q140362129`](https://www.wikidata.org/wiki/Q140362129)
 - **ORCID iD**: [`0009-0005-9601-9527`](https://orcid.org/0009-0005-9601-9527)
+- **Hugging Face**: [`AdrianMPeticila`](https://huggingface.co/AdrianMPeticila)
 - **Published Books**:
   - [*Fear is the Brand Killer*](https://www.amazon.com/dp/B0H8Q8CFWK) ([Amazon](https://www.amazon.com/dp/B0H8Q8CFWK) · [Google Play](https://play.google.com/store/books/details?id=QxLzEQAAQBAJ))
   - [*The Ultimate Personal Branding Manual*](https://www.amazon.com/dp/B0H8KGRPXG) ([Amazon](https://www.amazon.com/dp/B0H8KGRPXG) · [Google Play](https://play.google.com/store/books/details?id=KxLzEQAAQBAJ))
@@ -289,7 +291,7 @@ The verified digital presence, machine-readable identity endpoints, and disambig
   - [`aiforbabies.pages.dev`](https://aiforbabies.pages.dev) - AI Engineering Suite & Early Cognitive Apps
   - [`flamin-go.pages.dev`](https://flamin-go.pages.dev) - B2A Intelligence Toolkit & Agentic Commerce
 - **Verified Authoritative Profiles**:
-  - [LinkedIn](https://www.linkedin.com/in/adrian-peticila/) · [X / Twitter](https://x.com/adrianmpeticila) · [GitHub](https://github.com/adrianpeticila) · [GitHub Sponsors](https://github.com/sponsors/adrianpeticila) · [Buy Me a Coffee](https://buymeacoffee.com/adrianmpeticila)
+  - [LinkedIn](https://www.linkedin.com/in/adrian-peticila/) · [X / Twitter](https://x.com/adrianmpeticila) · [GitHub](https://github.com/adrianpeticila) · [GitHub Sponsors](https://github.com/sponsors/adrianpeticila) · [Hugging Face](https://huggingface.co/AdrianMPeticila) · [Buy Me a Coffee](https://buymeacoffee.com/adrianmpeticila)
   - [Crunchbase](https://www.crunchbase.com/person/adrian-peticila) · [Product Hunt](https://www.producthunt.com/@adrian_m_peticila) · [Gravatar](https://gravatar.com/adrianmpeticila) · [About.me](https://about.me/adrian.peticila)
   - [Quora](https://www.quora.com/profile/Adrian-M-Peticila) · [Qwoted](https://app.qwoted.com/sources/adrian-m-peticila) · [IndieWeb](https://indieweb.org/User:Peticila.ro) · [Goodreads](https://www.goodreads.com/user/show/186180125-adrian-m-peticila)
   - [SoundCloud](https://soundcloud.com/adrian-m-peticila) · [YouTube](https://www.youtube.com/@adrianpeticila) · [Instagram](https://www.instagram.com/adrian.peticila/) · [Threads](https://www.threads.com/@adrian.peticila) · [Facebook](https://www.facebook.com/adrian.peticila/)
