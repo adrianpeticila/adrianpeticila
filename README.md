@@ -30,10 +30,10 @@
 <a href="https://github.com/adrianpeticila/grai-gate-action"><img src="https://img.shields.io/badge/grai--gate-free%20style%20gate-141413?style=for-the-badge&logo=githubactions&logoColor=white" alt="grai-gate" /></a>
 <a href="https://grai.page/mcp"><img src="https://img.shields.io/badge/grai--mcp-MCP%20server-0EA5E9?style=for-the-badge" alt="grai-mcp" /></a>
   <a href="https://flamin-go.pages.dev"><img src="https://img.shields.io/badge/flamin.go-B2A%20intelligence-FF1A75?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="flamin.go" /></a>
-  <a href="https://doi.org/10.5281/zenodo.25505399"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25505399.svg" alt="Zenodo DOI 10.5281/zenodo.25505399" /></a>
+  <a href="https://doi.org/10.5281/zenodo.25505399"><img src="https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25505399-1682D4?style=for-the-badge&logo=zenodo&logoColor=white" alt="Zenodo DOI 10.5281/zenodo.25505399" /></a>
   <a href="https://github.com/adrianpeticila/gorgona/releases/tag/v0.2.1"><img src="https://img.shields.io/badge/gorgona-v0.2.1%20guardrails-7c3aed?style=for-the-badge&logo=python&logoColor=white" alt="gorgona v0.2.1" /></a>
   <a href="https://grai.page/try"><img src="https://img.shields.io/badge/ChatGPT%20Plugin-grai%20v0.1.6-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="grai ChatGPT Plugin" /></a>
-  <a href="https://hydra.peticila.ro"><img src="https://img.shields.io/badge/hydra-15%20gates-111111?style=for-the-badge&logo=github&logoColor=white" alt="hydra" /></a>
+  <a href="https://hydra.peticila.ro"><img src="https://img.shields.io/badge/hydra-16%20gates-111111?style=for-the-badge&logo=github&logoColor=white" alt="hydra" /></a>
   <a href="https://www.crunchbase.com/person/adrian-peticila"><img src="https://img.shields.io/badge/Crunchbase-adrian--peticila-0288D1?style=for-the-badge&logo=crunchbase&logoColor=white" alt="Crunchbase" /></a>
   <a href="https://orcid.org/0009-0005-9601-9527"><img src="https://img.shields.io/badge/ORCID-0009--0005--9601--9527-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" /></a>
   <a href="https://huggingface.co/AdrianMPeticila"><img src="https://img.shields.io/badge/Hugging%20Face-AdrianMPeticila-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
@@ -142,7 +142,7 @@ All archived releases are anchored to **ORCID [`0009-0005-9601-9527`](https://or
 
 | Work | Version | Concept DOI (All Versions) | Version DOI | License |
 | :--- | :---: | :--- | :--- | :---: |
-| [**`gorgona`**](https://github.com/adrianpeticila/gorgona): Deterministic Zero-Dependency Runtime Guardrails for Multi-Agent Workflows | `v0.2.1` | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25505399.svg)](https://doi.org/10.5281/zenodo.25505399) | [`10.5281/zenodo.25505400`](https://doi.org/10.5281/zenodo.25505400) | MIT |
+| [**`gorgona`**](https://github.com/adrianpeticila/gorgona): Deterministic Zero-Dependency Runtime Guardrails for Multi-Agent Workflows | `v0.2.1` | [![Zenodo DOI 10.5281/zenodo.25505399](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25505399-1682D4?logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25505399) | [`10.5281/zenodo.25505400`](https://doi.org/10.5281/zenodo.25505400) | MIT |
 
 *Note: Independent software engineering work by Adrian M. Peticila. Unrelated to horticultural science or civil engineering publications by similarly named authors.*
 
