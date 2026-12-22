@@ -110,8 +110,6 @@ All prices verified live 2026-12-22 from [aah.monster](https://aah.monster) and 
 | `Scale` | [The Monster Job](https://aah.monster/the-monster-job/), 4 weeks | Full personal brand transformation | **€2,500** | [Monster →](https://aah.monster/the-monster-job/) |
 | `Scale` | [Monster on Retainer](https://aah.monster/monster-retainer/) | Ongoing brand system | **€2,000/mo** | [Retainer →](https://aah.monster/monster-retainer/) |
 
-**LinkedIn hub:** [aah.monster/li/](https://aah.monster/li/) ([Markdown](https://aah.monster/li.md)) · Direct landing page with core offers and the 9-tool B2B diagnostic suite.
-
 ### B2B Diagnostic Suite (`*.aah.monster`)
 
 Nine small tools. Free pre-checks run in the browser; paid audits and subscriptions apply the fix. Async only, zero calls.
@@ -182,7 +180,7 @@ All archived releases are anchored to **ORCID [`0009-0005-9601-9527`](https://or
 | [**`grai-gate-action`**](https://github.com/adrianpeticila/grai-gate-action) | `Active` | Free deterministic style gate for markdown (`v0.2.1`). GitHub Action, PyPI, pre-commit. v2 validation: 7/63 model docs flagged, 3/58 human docs. MIT. | [Marketplace](https://github.com/marketplace/actions/grai-gate) |
 | [**`gorgona`**](https://github.com/adrianpeticila/gorgona) | `Active` | Deterministic guardrail engine (`v0.2.1`, **Zenodo DOI `10.5281/zenodo.25505399`**). 4 core guard engines (Exposure, Isolation, TextCleaner, MemoryGraph), 6 CLI commands, 37/37 tests, 100% Python stdlib. MIT. | [Zenodo DOI](https://doi.org/10.5281/zenodo.25505399) |
 | [**`hydra`**](https://github.com/adrianpeticila/hydra) | `Active` | Hydra B2B Marketing Engine (`48` commits). 16 deterministic micro-tools for brand sanity, editorial gating, and cognitive tension analysis. MIT. | [hydra.peticila.ro](https://hydra.peticila.ro) |
-| [**`aah.monster`**](https://github.com/adrianpeticila/aah.monster) | `Active` | Contrarian B2B brand strategy studio, [LinkedIn hub (`/li/`)](https://aah.monster/li/), 9 diagnostic tools (`*.aah.monster`), Positioning MCP, Daemon API, and press proof (IdeaMensch, Authority Magazine). | [aah.monster](https://aah.monster) · [li](https://aah.monster/li/) |
+| [**`aah.monster`**](https://github.com/adrianpeticila/aah.monster) | `Active` | Contrarian B2B brand strategy studio, 9 diagnostic tools (`*.aah.monster`), Positioning MCP, Daemon API, and press proof (IdeaMensch, Authority Magazine). | [aah.monster](https://aah.monster) |
 | [**`peticila.ro`**](https://github.com/adrianpeticila/peticila.ro) | `Active` | Canonical digital home & entity graph (Wikidata `Q140362129`, ORCID `0009-0005-9601-9527`, Zenodo, Hugging Face), brand engineering essays, and Nemesis LI grader. | [peticila.ro](https://peticila.ro) |
 
 #### Live / Maintenance & Utility Archive
