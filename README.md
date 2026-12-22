@@ -110,6 +110,24 @@ All prices verified live 2026-12-22 from [aah.monster](https://aah.monster) and 
 | `Scale` | [The Monster Job](https://aah.monster/the-monster-job/), 4 weeks | Full personal brand transformation | **€2,500** | [Monster →](https://aah.monster/the-monster-job/) |
 | `Scale` | [Monster on Retainer](https://aah.monster/monster-retainer/) | Ongoing brand system | **€2,000/mo** | [Retainer →](https://aah.monster/monster-retainer/) |
 
+**LinkedIn hub:** [aah.monster/li/](https://aah.monster/li/) ([Markdown](https://aah.monster/li.md)) · Direct landing page with core offers and the 9-tool B2B diagnostic suite.
+
+### B2B Diagnostic Suite (`*.aah.monster`)
+
+Nine small tools. Free pre-checks run in the browser; paid audits and subscriptions apply the fix. Async only, zero calls.
+
+| Tool | What it does | Pricing | Link |
+| :--- | :--- | :---: | :---: |
+| **Funnel by aah** | Checks paid landing pages on iPhone and desktop for broken forms, consent banner overlap and dropped GA4/CRM leads | Free check · Audit EUR 149 · Solo EUR 49/mo | [funnel.aah.monster →](https://funnel.aah.monster/) |
+| **Answer by aah** | Diagnoses why ChatGPT, Perplexity and Claude cite competitors instead of you, with evidence and page briefs | Free check · Audit EUR 149 | [answer.aah.monster →](https://answer.aah.monster/) |
+| **Facts by aah** | Finds where public pages contradict each other on prices, plan limits and company numbers (EN/DE) | Free scan · Core EUR 39/mo | [facts.aah.monster →](https://facts.aah.monster/) |
+| **NDA by aah** | Scans agency sites for confidential client-name leaks in alt text, file names, metadata and documents (browser-only) | Free scan · Audit EUR 149 · Pro EUR 49/mo | [nda.aah.monster →](https://nda.aah.monster/) |
+| **UTM by aah** | Reads GA4 source exports and finds attribution leaks with a tested regex fix (no Google login) | Free check · Fix Pass EUR 19 | [utm.aah.monster →](https://utm.aah.monster/) |
+| **Calls by aah** | Turns sales call transcripts into ranked buyer questions and page briefs, names redacted locally | Free (5 calls) · Solo EUR 39/mo | [calls.aah.monster →](https://calls.aah.monster/) |
+| **Patch by aah** | Turns SEO findings into diffs you approve once, applies them and proves each change in raw HTML | Free (3 diffs/mo) · Solo EUR 29/mo | [patch.aah.monster →](https://patch.aah.monster/) |
+| **MiCA by aah** | Pre-checks crypto marketing drafts against 8 MiCA rules in the browser (not legal advice) | Free pre-check · Waitlist | [mica.aah.monster →](https://mica.aah.monster/) |
+| **Claims by aah** | Scans EU compliance and product pages for stale or unclear claims against a sourced regulatory timeline (not legal advice) | Free scan · Audit EUR 149 | [claims.aah.monster →](https://claims.aah.monster/) |
+
 Plus books: [*Fear is the Brand Killer*](https://www.amazon.com/dp/B0H8Q8CFWK) ([Amazon](https://www.amazon.com/dp/B0H8Q8CFWK) · [Google Play](https://play.google.com/store/books/details?id=QxLzEQAAQBAJ)) €49, [*Personal Branding Manual*](https://www.amazon.com/dp/B0H8KGRPXG) ([Amazon](https://www.amazon.com/dp/B0H8KGRPXG) · [Google Play](https://play.google.com/store/books/details?id=KxLzEQAAQBAJ)) €97. Gorgona GEO Deploy and Hydra Firewall are bespoke, quoted per scope, not fixed ladder items.
 
 ### Funnel that actually converts
@@ -164,7 +182,7 @@ All archived releases are anchored to **ORCID [`0009-0005-9601-9527`](https://or
 | [**`grai-gate-action`**](https://github.com/adrianpeticila/grai-gate-action) | `Active` | Free deterministic style gate for markdown (`v0.2.1`). GitHub Action, PyPI, pre-commit. v2 validation: 7/63 model docs flagged, 3/58 human docs. MIT. | [Marketplace](https://github.com/marketplace/actions/grai-gate) |
 | [**`gorgona`**](https://github.com/adrianpeticila/gorgona) | `Active` | Deterministic guardrail engine (`v0.2.1`, **Zenodo DOI `10.5281/zenodo.25505399`**). 4 core guard engines (Exposure, Isolation, TextCleaner, MemoryGraph), 6 CLI commands, 37/37 tests, 100% Python stdlib. MIT. | [Zenodo DOI](https://doi.org/10.5281/zenodo.25505399) |
 | [**`hydra`**](https://github.com/adrianpeticila/hydra) | `Active` | Hydra B2B Marketing Engine (`48` commits). 16 deterministic micro-tools for brand sanity, editorial gating, and cognitive tension analysis. MIT. | [hydra.peticila.ro](https://hydra.peticila.ro) |
-| [**`aah.monster`**](https://github.com/adrianpeticila/aah.monster) | `Active` | Contrarian B2B brand strategy studio, 9 diagnostic tools (`*.aah.monster`), Positioning MCP, Daemon API, and press proof (IdeaMensch, Citation Labs, Authority Magazine). | [aah.monster](https://aah.monster) |
+| [**`aah.monster`**](https://github.com/adrianpeticila/aah.monster) | `Active` | Contrarian B2B brand strategy studio, [LinkedIn hub (`/li/`)](https://aah.monster/li/), 9 diagnostic tools (`*.aah.monster`), Positioning MCP, Daemon API, and press proof (IdeaMensch, Authority Magazine). | [aah.monster](https://aah.monster) · [li](https://aah.monster/li/) |
 | [**`peticila.ro`**](https://github.com/adrianpeticila/peticila.ro) | `Active` | Canonical digital home & entity graph (Wikidata `Q140362129`, ORCID `0009-0005-9601-9527`, Zenodo, Hugging Face), brand engineering essays, and Nemesis LI grader. | [peticila.ro](https://peticila.ro) |
 
 #### Live / Maintenance & Utility Archive
