@@ -30,7 +30,9 @@
 <a href="https://github.com/adrianpeticila/grai-gate-action"><img src="https://img.shields.io/badge/grai--gate-free%20style%20gate-141413?style=for-the-badge&logo=githubactions&logoColor=white" alt="grai-gate" /></a>
 <a href="https://grai.page/mcp"><img src="https://img.shields.io/badge/grai--mcp-MCP%20server-0EA5E9?style=for-the-badge" alt="grai-mcp" /></a>
   <a href="https://flamin-go.pages.dev"><img src="https://img.shields.io/badge/flamin.go-B2A%20intelligence-FF1A75?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="flamin.go" /></a>
-  <a href="https://github.com/adrianpeticila/gorgona"><img src="https://img.shields.io/badge/gorgona-v0.2.0%20guardrails-7c3aed?style=for-the-badge&logo=python&logoColor=white" alt="gorgona" /></a>
+  <a href="https://doi.org/10.5281/zenodo.25505399"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25505399.svg" alt="Zenodo DOI 10.5281/zenodo.25505399" /></a>
+  <a href="https://github.com/adrianpeticila/gorgona/releases/tag/v0.2.1"><img src="https://img.shields.io/badge/gorgona-v0.2.1%20guardrails-7c3aed?style=for-the-badge&logo=python&logoColor=white" alt="gorgona v0.2.1" /></a>
+  <a href="https://grai.page/try"><img src="https://img.shields.io/badge/ChatGPT%20Plugin-grai%20v0.1.6-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="grai ChatGPT Plugin" /></a>
   <a href="https://hydra.peticila.ro"><img src="https://img.shields.io/badge/hydra-15%20gates-111111?style=for-the-badge&logo=github&logoColor=white" alt="hydra" /></a>
   <a href="https://www.crunchbase.com/person/adrian-peticila"><img src="https://img.shields.io/badge/Crunchbase-adrian--peticila-0288D1?style=for-the-badge&logo=crunchbase&logoColor=white" alt="Crunchbase" /></a>
   <a href="https://orcid.org/0009-0005-9601-9527"><img src="https://img.shields.io/badge/ORCID-0009--0005--9601--9527-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" /></a>
@@ -64,7 +66,7 @@ B2B tech and software services with traction but diluted positioning. Losing on 
 brand → positioning → gates → AI → automation → measurement, a deterministic system. Hydra is the shelf of 15 deterministic gates (Chasm, Slop, Canon, Aeolus, Roast, Deck) on [hydra.peticila.ro](https://hydra.peticila.ro). Gorgona is the deterministic guardrail engine that stops runaway AI coding agents (sub-10ms cold start, zero dependencies, 4 guard engines).
 
 ### Proof
-Live systems, not slides. Hydra ships 15 gates verified 200 OK today, 43 commits on main. Gorgona v0.2.0 ships 4 core guard engines, 6 CLI commands, and 37/37 passing tests with 100% Python stdlib. See System status below for verifiable live values. Every new client adds a row, nothing gets overwritten.
+Live systems, not slides. Hydra ships 16 live gates (48 commits on main). Gorgona v0.2.1 (archived on Zenodo, DOI 10.5281/zenodo.25505399) ships 4 core guard engines, 6 CLI commands, and 37/37 passing tests with 100% Python stdlib. See System status below for verifiable live values. Every new client adds a row, nothing gets overwritten.
 
 <p align="center">
   <a href="https://peticila.ro/nemesis-li/"><img src="https://img.shields.io/badge/Test%20free%20in%202%20min-Nemesis%20LI-1f883d?style=for-the-badge" alt="Test free" /></a>
@@ -90,7 +92,7 @@ Not a dev portfolio. An archive of systems, auditable, versioned gates I actuall
 
 ## Pricing ladder → enter where you are
 
-All prices scraped live 2026-10-06 from [aah.monster](https://aah.monster). Roast is $19 USD.
+All prices verified live 2026-12-22 from [aah.monster](https://aah.monster) and [grai.page](https://grai.page). Roast is $19 USD.
 
 | Step | Product | Who it is for | Price | Link |
 | :--- | :--- | :--- | :---: | :---: |
@@ -100,7 +102,7 @@ All prices scraped live 2026-10-06 from [aah.monster](https://aah.monster). Roas
 | `Free` | [AI Tell Checker](https://grai.page/ai-tells/) (browser, no account) | Writers checking a draft against the twelve Wikipedia patterns | **€0** | [Check →](https://grai.page/ai-tells/) |
 | `Free` | [grai-gate](https://github.com/adrianpeticila/grai-gate-action) (GitHub Action, PyPI, pre-commit) | Docs and CI teams checking markdown | **€0** | [GitHub →](https://github.com/adrianpeticila/grai-gate-action) |
 | `Free` | [grai-mcp](https://grai.page/mcp) (MCP server, PyPI, official MCP Registry, Docker) | Coding agents that gate drafts before shipping | **€0** | [MCP →](https://grai.page/mcp) |
-| `Engine` | [grai](https://grai.page) (v3.3.0: Starter Audit Pass $19, Solo Offline $79/yr, Agency Verification Protocol $99/mo or $790/yr, Executive DFY $950, Presets $39) | The gatekeeper and proof engine for human voice. Binary style gate + ECDSA signed audit cards | **$19 to $950** | [grai.page →](https://grai.page) |
+| `Engine` | [grai](https://grai.page) (v3.3.0: Free scorer & gate, Solo Offline $79/yr, Agency Verification Protocol $99/mo or $790/yr, Executive DFY $950, Presets $39) | The gatekeeper and proof engine for human voice. Binary style gate + ECDSA signed audit cards | **$0 to $950** | [grai.page →](https://grai.page) |
 | `Asset` | [Voice Fingerprint](https://aah.monster/voice-fingerprint/) | Teams paying for invisible writing | **€249** | [Voice →](https://aah.monster/voice-fingerprint/) |
 | `Diagnostic` | [Personal Brand Audit](https://aah.monster/brand-audit/), async 48 to 72h | Founder or C-level with unclear message | **€199** | [Audit →](https://aah.monster/brand-audit/) |
 | `Rebuild` | [Positioning Sprint](https://aah.monster/positioning-sprint/), 5 days | B2B that sounds like everyone | **€499** | [Sprint →](https://aah.monster/positioning-sprint/) |
@@ -121,15 +123,29 @@ If you are technical, verify it. If you are not, skip it. This table is for the 
 
 | What | Live value | Source | Link |
 | :--- | :--- | :--- | :---: |
-| Gates live | 15 on hydra.peticila.ro, all 200 OK today | curl 2026-10-06 | [Live →](https://hydra.peticila.ro) |
-| Hydra main | 43 commits | git log | [Commits →](https://github.com/adrianpeticila/hydra) |
-| grai v3.3.0 | 618 KB local-first workbench, binary PASS/FAIL style gate (8 rules + CV >= 0.32), shared ECDSA P-256 audit cards, live registry seals (/verify/:hash), Stripe webhook provisioning, 43/43 checks, 9/9 canaries, 25/25 protocol tests | grai.page | [grai →](https://grai.page) |
-| Gorgona v0.2.0 | 4 guard engines, 6 CLI commands, 37/37 tests | pytest + stdlib | [Gorgona →](https://github.com/adrianpeticila/gorgona) |
-| Profile | public repos, 77 followers | api.github.com | [Profile →](https://github.com/adrianpeticila) |
+| Gates live | 16 on hydra.peticila.ro (incl. bullshit-detector) | curl 2026-12-22 | [Live →](https://hydra.peticila.ro) |
+| Hydra main | 48 commits | GitHub API | [Commits →](https://github.com/adrianpeticila/hydra) |
+| grai v3.3.0 | 618 KB local-first workbench, binary PASS/FAIL style gate (8 rules + CV >= 0.32), Unicode/homoglyph gate, shared ECDSA P-256 audit cards, live registry seals (`/verify/:hash`) | grai.page | [grai →](https://grai.page) |
+| grai-mcp v0.1.6 | 6 MCP tools, PyPI (`grai-mcp`), Official MCP Registry, remote `/api/mcp` & OpenAI ChatGPT Plugin | PyPI + OpenAI | [Plugin →](https://grai.page/try) |
+| Gorgona v0.2.1 | 4 guard engines, 6 CLI commands, 37/37 tests, Zenodo DOI `10.5281/zenodo.25505399` | Zenodo + stdlib | [DOI →](https://doi.org/10.5281/zenodo.25505399) |
+| Profile | 13 original public repos (42 incl. forks), 120 followers | api.github.com | [Profile →](https://github.com/adrianpeticila) |
 | Nemesis LI | LinkedIn profile grader + instant Stripe checkout | peticila.ro | [Nemesis →](https://peticila.ro/nemesis-li/) |
 | Daemon | daemon.md + daemon-data.json 200 OK, v1.0 | curl + json | [JSON →](https://peticila.ro/daemon-data.json) |
 
 Not social proof. System proof. For the buyer who checks before wiring €2,500. Business proof (Before/After pipeline, citations) lives in case-studies/ and grows per client.
+
+---
+
+## Archived Research & Software (Zenodo / ORCID)
+
+All archived releases are anchored to **ORCID [`0009-0005-9601-9527`](https://orcid.org/0009-0005-9601-9527)** and **Wikidata [`Q140362129`](https://www.wikidata.org/wiki/Q140362129)** for unambiguous attribution.
+
+| Work | Version | Concept DOI (All Versions) | Version DOI | License |
+| :--- | :---: | :--- | :--- | :---: |
+| [**`gorgona`**](https://github.com/adrianpeticila/gorgona): Deterministic Zero-Dependency Runtime Guardrails for Multi-Agent Workflows | `v0.2.1` | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25505399.svg)](https://doi.org/10.5281/zenodo.25505399) | [`10.5281/zenodo.25505400`](https://doi.org/10.5281/zenodo.25505400) | MIT |
+
+*Note: Independent software engineering work by Adrian M. Peticila. Unrelated to horticultural science or civil engineering publications by similarly named authors.*
+
 
 ---
 
@@ -140,21 +156,27 @@ Not social proof. System proof. For the buyer who checks before wiring €2,500.
 - **[grai-gate](https://github.com/adrianpeticila/grai-gate-action)**: Free deterministic style gate for markdown. GitHub Action, PyPI, and pre-commit. v2 validation: 7 of 63 model docs flagged, 3 of 58 human docs. Precision 70.0%, recall 11.1%. MIT.
 - **[Gorgona](https://github.com/adrianpeticila/gorgona)**: Turn runaway AI agents to stone. The deterministic guardrail engine, model router, and execution discipline for autonomous AI agents. Pure Python, zero dependencies.
 
-| Repository | Focus & Architecture | Live Deployment |
-| :--- | :--- | :--- |
-| [**`grai`**](https://github.com/adrianpeticila/grai) | The gatekeeper and proof engine for human voice (v3.3.0). MIT 5-file instruction harness, Agent Skill, binary PASS/FAIL style gate (8 rules plus $CV \ge 0.32$), shared ECDSA P-256 audit cards, live registry seals (`/verify/:hash`), Style Lock, Voice DNA Presets, and 134,522-post empirical study. | [grai.page](https://grai.page) |
-| [**`grai-gate`**](https://github.com/adrianpeticila/grai-gate-action) | Free deterministic style gate for markdown. GitHub Action, PyPI, pre-commit. v2 validation: 7/63 model docs flagged, 3/58 human docs. | [Marketplace](https://github.com/marketplace/actions/grai-gate) |
-| [**`gorgona`**](https://github.com/adrianpeticila/gorgona) | Deterministic guardrail engine for autonomous AI agents. 4 core guard engines (Exposure, Isolation, TextCleaner, MemoryGraph), 6 CLI commands, 37/37 passing tests, 100% Python stdlib. | [gorgona docs](https://github.com/adrianpeticila/gorgona) |
-| [**`hydra`**](https://github.com/adrianpeticila/hydra) | Hydra B2B Marketing Engine. Deterministic multi-agent framework and 15 micro-tools for brand sanity, editorial gating, and cognitive tension analysis. | [hydra.peticila.ro](https://hydra.peticila.ro) |
-| [**`ai-babies`**](https://github.com/adrianpeticila/ai-babies) | Developer-first AI engineering suite (77-term dictionary, Prompt Engine, RAG course, WebMCP tools) and multimodal early-learning cognitive training application. | [aiforbabies.pages.dev](https://aiforbabies.pages.dev) |
-| [**`flamin-go`**](https://github.com/adrianpeticila/flamin-go) | B2A intelligence toolkit for solopreneurs & micro-SaaS: automated competitor teardowns, FastMCP agent servers, and M2M agentic commerce. | [flamin-go.pages.dev](https://flamin-go.pages.dev) |
-| [**`aah.monster`**](https://github.com/adrianpeticila/aah.monster) | Contrarian B2B brand strategy, positioning advisory, marketing intelligence, and developer-facing MCP tools. | [aah.monster](https://aah.monster) |
-| [**`peticila.ro`**](https://github.com/adrianpeticila/peticila.ro) | Canonical digital home, brand engineering essays, Nemesis LI profile grader with Stripe checkout, and CMO Intelligence Protocol MCP. | [peticila.ro](https://peticila.ro) |
-| [**`aponia.ro`**](https://github.com/adrianpeticila/aponia.ro) | Zero-friction clinical respite directory and practice marketing portal for independent psychotherapists. | [aponia.ro](https://aponia.ro) |
-| [**`app.aponia.ro`**](https://github.com/adrianpeticila/aponia.ro) | Cross-platform clinical practice portal, scheduling engine, and therapeutic progression suite (React Native Web, Firebase). | [app.aponia.ro](https://app.aponia.ro) |
-| [**`b2b-bullshit-detector`**](https://github.com/adrianpeticila/b2b-bullshit-detector) | Deterministic buzzword, fluff, and cognitive dilution analyzer for executive copy and pitch decks. | [b2b-bullshit-detector](https://github.com/adrianpeticila/b2b-bullshit-detector) |
-| [**`llmstxt-generator`**](https://github.com/adrianpeticila/llmstxt-generator) | AI-native site documentation builder and standardized LLM crawler manifest creator. | [llmstxt-generator](https://github.com/adrianpeticila/llmstxt-generator) |
-| [**`adrianpeticila`**](https://github.com/adrianpeticila/adrianpeticila) | Canonical identity repository, profile configuration, and automated workflow orchestrations. | [adrianpeticila](https://github.com/adrianpeticila) |
+#### Active Flagship (Current Focus)
+
+| Repository | Status | Focus & Architecture | Live Deployment |
+| :--- | :---: | :--- | :--- |
+| [**`grai`**](https://github.com/adrianpeticila/grai) | `Active` | The gatekeeper and proof engine for human voice (commercial workbench `v3.3.0`, `grai-mcp v0.1.6` with 6 tools & OpenAI ChatGPT Plugin). MIT 5-file instruction harness, binary PASS/FAIL style gate (8 rules plus $CV \ge 0.32$), Unicode/homoglyph gate, ECDSA P-256 seals (`/verify/:hash`), and 35+ `/vs/` comparisons (incl. `/vs/voice-skills`, `/vs/prosode`). | [grai.page](https://grai.page) · [Plugin](https://grai.page/try) |
+| [**`grai-gate-action`**](https://github.com/adrianpeticila/grai-gate-action) | `Active` | Free deterministic style gate for markdown (`v0.2.1`). GitHub Action, PyPI, pre-commit. v2 validation: 7/63 model docs flagged, 3/58 human docs. MIT. | [Marketplace](https://github.com/marketplace/actions/grai-gate) |
+| [**`gorgona`**](https://github.com/adrianpeticila/gorgona) | `Active` | Deterministic guardrail engine (`v0.2.1`, **Zenodo DOI `10.5281/zenodo.25505399`**). 4 core guard engines (Exposure, Isolation, TextCleaner, MemoryGraph), 6 CLI commands, 37/37 tests, 100% Python stdlib. MIT. | [Zenodo DOI](https://doi.org/10.5281/zenodo.25505399) |
+| [**`hydra`**](https://github.com/adrianpeticila/hydra) | `Active` | Hydra B2B Marketing Engine (`48` commits). 16 deterministic micro-tools for brand sanity, editorial gating, and cognitive tension analysis. MIT. | [hydra.peticila.ro](https://hydra.peticila.ro) |
+| [**`aah.monster`**](https://github.com/adrianpeticila/aah.monster) | `Active` | Contrarian B2B brand strategy studio, 9 diagnostic tools (`*.aah.monster`), Positioning MCP, Daemon API, and press proof (IdeaMensch, Citation Labs, Authority Magazine). | [aah.monster](https://aah.monster) |
+| [**`peticila.ro`**](https://github.com/adrianpeticila/peticila.ro) | `Active` | Canonical digital home & entity graph (Wikidata `Q140362129`, ORCID `0009-0005-9601-9527`, Zenodo, Hugging Face), brand engineering essays, and Nemesis LI grader. | [peticila.ro](https://peticila.ro) |
+
+#### Live / Maintenance & Utility Archive
+
+| Repository | Status | Focus & Architecture | Live Deployment |
+| :--- | :---: | :--- | :--- |
+| [**`aponia.ro`**](https://github.com/adrianpeticila/aponia.ro) | `Maintenance` | Practice management & anti-no-show scheduling portal for independent psychotherapists in Romania (frontend public; app portal private at `app.aponia.ro`). | [aponia.ro](https://aponia.ro) |
+| [**`flamin-go`**](https://github.com/adrianpeticila/flamin-go) | `Maintenance` | B2A intelligence toolkit for solopreneurs: competitor teardowns, FastMCP specs, and Spamtrap Canary (active track). MIT. | [flamin-go.pages.dev](https://flamin-go.pages.dev) |
+| [**`ai-babies`**](https://github.com/adrianpeticila/ai-babies) | `Archive` | Developer-first AI engineering suite (77-term dictionary, Prompt Engine, RAG course, WebMCP specs, Agent Gym). Live static archive. MIT. | [aiforbabies.pages.dev](https://aiforbabies.pages.dev) |
+| [**`b2b-bullshit-detector`**](https://github.com/adrianpeticila/b2b-bullshit-detector) | `Moved` | Deterministic buzzword and fluff analyzer. Moved into Hydra shelf. | [hydra.peticila.ro/bullshit-detector](https://hydra.peticila.ro/bullshit-detector/) |
+| [**`llmstxt-generator`**](https://github.com/adrianpeticila/llmstxt-generator) | `Moved` | AI-native `llms.txt` documentation builder. Moved into `aah.monster` tools. | [aah.monster/tools/llms-generator](https://aah.monster/tools/llms-generator/) |
+| [**`adrianpeticila`**](https://github.com/adrianpeticila/adrianpeticila) | `Meta` | Canonical identity repository, profile README, and automated workflow orchestrations. | [adrianpeticila](https://github.com/adrianpeticila) |
 
 ---
 
@@ -172,7 +194,7 @@ Not social proof. System proof. For the buyer who checks before wiring €2,500.
 - [**The Guilt Trip**](https://hydra.peticila.ro/guilt/): Dark pattern and emotional pressure audit for product copy.
 - [**Deck Rubric**](https://hydra.peticila.ro/deck/): 11-point pitch deck diagnostic.
 - [**Homepage Roaster**](https://hydra.peticila.ro/roast/): Automated inspection of positioning clarity, value proposition, and friction points.
-- [**Aponia Clinical Suite**](https://aponia.ro/wellbeing/demo-unelte.html): Popas, Jupiter, Mars, and Mercury client-side clinical respite tools.
+- [**Aponia Wellbeing Demo**](https://aponia.ro/wellbeing/demo-unelte.html): Client-side clinical respite demo for independent therapists (legacy suite).
 - [**Rhea Audit**](https://aponia.ro/rhea/): Practitioner visibility and digital footprint audit.
 - [**AAH! Developer Suite**](https://aah.monster): [Gaia Code](https://aah.monster/gaia-code/), [Eos MCP](https://aah.monster/eos-mcp/), and [Positioning Audit MCP](https://aah.monster/mcp/).
 
@@ -275,6 +297,7 @@ The verified digital presence, machine-readable identity endpoints, and disambig
 
 - **Wikidata Entity**: [`Q140362129`](https://www.wikidata.org/wiki/Q140362129)
 - **ORCID iD**: [`0009-0005-9601-9527`](https://orcid.org/0009-0005-9601-9527)
+- **Zenodo Author Archive**: [`gorgona` v0.2.1 - Concept DOI `10.5281/zenodo.25505399`](https://doi.org/10.5281/zenodo.25505399) (Version DOI [`10.5281/zenodo.25505400`](https://doi.org/10.5281/zenodo.25505400))
 - **Hugging Face**: [`AdrianMPeticila`](https://huggingface.co/AdrianMPeticila)
 - **Published Books**:
   - [*Fear is the Brand Killer*](https://www.amazon.com/dp/B0H8Q8CFWK) ([Amazon](https://www.amazon.com/dp/B0H8Q8CFWK) · [Google Play](https://play.google.com/store/books/details?id=QxLzEQAAQBAJ))
