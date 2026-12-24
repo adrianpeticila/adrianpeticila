@@ -12,14 +12,14 @@
 <p align="center">
   <a href="https://peticila.ro"><img src="https://img.shields.io/badge/peticila.ro-personal%20hub-C82820?style=for-the-badge&logo=safari&logoColor=white" alt="peticila.ro" /></a>
   <a href="https://aah.monster"><img src="https://img.shields.io/badge/aah.monster-brand%20studio-141413?style=for-the-badge&logo=target&logoColor=white" alt="aah.monster" /></a>
-  <a href="https://grai.page"><img src="https://img.shields.io/badge/grai-voice%20engine-D9480F?style=for-the-badge&logo=quill&logoColor=white" alt="grai" /></a>
+  <a href="https://grai.page"><img src="https://img.shields.io/badge/grai-voice%20engine-C82820?style=for-the-badge&logo=quill&logoColor=white" alt="grai" /></a>
   <a href="https://aponia.ro"><img src="https://img.shields.io/badge/aponia.ro-clinical%20portal-141413?style=for-the-badge&logo=calendly&logoColor=white" alt="aponia.ro" /></a>
   <a href="https://www.linkedin.com/in/adrian-peticila/"><img src="https://img.shields.io/badge/LinkedIn-141413?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://x.com/adrianmpeticila"><img src="https://img.shields.io/badge/X-141413?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://github.com/sponsors/adrianpeticila"><img src="https://img.shields.io/badge/GitHub%20Sponsors-C82820?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors" /></a>
-  <a href="https://www.wikidata.org/wiki/Q140362129"><img src="https://img.shields.io/badge/Wikidata-Q140362129-57534B?style=for-the-badge&logo=wikidata&logoColor=white" alt="Wikidata" /></a>
-  <a href="https://orcid.org/0009-0005-9601-9527"><img src="https://img.shields.io/badge/ORCID-0009--0005--9601--9527-57534B?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" /></a>
-  <a href="https://doi.org/10.5281/zenodo.25505399"><img src="https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25505399-57534B?style=for-the-badge&logo=zenodo&logoColor=white" alt="Zenodo DOI 10.5281/zenodo.25505399" /></a>
+  <a href="https://www.wikidata.org/wiki/Q140362129"><img src="https://img.shields.io/badge/Wikidata-Q140362129-141413?style=for-the-badge&logo=wikidata&logoColor=white" alt="Wikidata" /></a>
+  <a href="https://orcid.org/0009-0005-9601-9527"><img src="https://img.shields.io/badge/ORCID-0009--0005--9601--9527-141413?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" /></a>
+  <a href="https://doi.org/10.5281/zenodo.25505399"><img src="https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25505399-141413?style=for-the-badge&logo=zenodo&logoColor=white" alt="Zenodo DOI 10.5281/zenodo.25505399" /></a>
 </p>
 
 </div>
@@ -52,8 +52,8 @@ brand → positioning → gates → AI → automation → measurement, a determi
 Live systems, not slides. Hydra ships 16 live gates (48 commits on main). Gorgona v0.2.1 (archived on Zenodo, DOI 10.5281/zenodo.25505399) ships 4 core guard engines, 6 CLI commands, and 37/37 passing tests with 100% Python stdlib. See System status below for verifiable live values. Every new client adds a row, nothing gets overwritten.
 
 <p align="center">
-  <a href="https://peticila.ro/nemesis-li/"><img src="https://img.shields.io/badge/Test%20free%20in%202%20min-Nemesis%20LI-1f883d?style=for-the-badge" alt="Test free" /></a>
-  <a href="https://aah.monster/brand-audit/"><img src="https://img.shields.io/badge/Book%20audit-%E2%82%AC199-f6f8fa?style=for-the-badge" alt="Book audit" /></a>
+  <a href="https://peticila.ro/nemesis-li/"><img src="https://img.shields.io/badge/Test%20free%20in%202%20min-Nemesis%20LI-141413?style=for-the-badge" alt="Test free" /></a>
+  <a href="https://aah.monster/brand-audit/"><img src="https://img.shields.io/badge/Book%20audit-%E2%82%AC199-C82820?style=for-the-badge" alt="Book audit" /></a>
 </p>
 
 ---
@@ -141,7 +141,7 @@ All archived releases are anchored to **ORCID [`0009-0005-9601-9527`](https://or
 
 | Work | Version | Concept DOI (All Versions) | Version DOI | License |
 | :--- | :---: | :--- | :--- | :---: |
-| [**`gorgona`**](https://github.com/adrianpeticila/gorgona): Deterministic Zero-Dependency Runtime Guardrails for Multi-Agent Workflows | `v0.2.1` | [![Zenodo DOI 10.5281/zenodo.25505399](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25505399-1682D4?logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25505399) | [`10.5281/zenodo.25505400`](https://doi.org/10.5281/zenodo.25505400) | MIT |
+| [**`gorgona`**](https://github.com/adrianpeticila/gorgona): Deterministic Zero-Dependency Runtime Guardrails for Multi-Agent Workflows | `v0.2.1` | [![Zenodo DOI 10.5281/zenodo.25505399](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25505399-141413?logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25505399) | [`10.5281/zenodo.25505400`](https://doi.org/10.5281/zenodo.25505400) | MIT |
 
 *Note: Independent software engineering work by Adrian M. Peticila. Unrelated to horticultural science or civil engineering publications by similarly named authors.*
 
@@ -225,17 +225,17 @@ Nine small diagnostic tools that find what dashboards miss. Free pre-checks run 
 ## 🛠 Technical Arsenal & Stack
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
-  <img src="https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white" alt="Astro" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/FastMCP-000000?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastMCP" />
-  <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare Workers" />
-  <img src="https://img.shields.io/badge/Cloudflare_Pages-F38020?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Cloudflare Pages" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Python-141413?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-141413?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Go-141413?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/Astro-141413?style=for-the-badge&logo=astro&logoColor=white" alt="Astro" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-141413?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/FastMCP-C82820?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastMCP" />
+  <img src="https://img.shields.io/badge/Cloudflare_Workers-141413?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare Workers" />
+  <img src="https://img.shields.io/badge/Cloudflare_Pages-141413?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Cloudflare Pages" />
+  <img src="https://img.shields.io/badge/Firebase-141413?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase" />
+  <img src="https://img.shields.io/badge/Docker-141413?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-141413?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions" />
 </p>
 
 - **Core Languages**: Python, TypeScript, Go, JavaScript, Bash, Modern HTML5 / CSS3
