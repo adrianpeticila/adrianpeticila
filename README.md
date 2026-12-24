@@ -110,7 +110,7 @@ Books: [*Fear is the Brand Killer*](https://www.amazon.com/dp/B0H8Q8CFWK) ([Amaz
 | Repository | Status | Focus & Architecture | Live Deployment |
 | :--- | :---: | :--- | :--- |
 | [**`aah.monster`**](https://github.com/adrianpeticila/aah.monster) | `Active` | Brand strategy and personal branding studio, 9 B2B diagnostic tools (`*.aah.monster`), Positioning MCP, Daemon API, and press proof. | [aah.monster](https://aah.monster) |
-| [**`grai`**](https://github.com/adrianpeticila/grai) | `Active` | Human voice verification engine (`v3.3.0`, `grai-mcp v0.1.6` with 6 tools & OpenAI ChatGPT Plugin). 643 KB local-first workbench, binary PASS/FAIL style gate (8 rules plus $CV \ge 0.32$), Unicode/homoglyph gate, ECDSA P-256 seals (`/verify/:hash`), 35+ `/vs/` comparisons, listed on [SaaSHub](https://www.saashub.com/grai-page-alternatives). | [grai.page](https://grai.page) · [Plugin](https://grai.page/try) |
+| [**`grai`**](https://github.com/adrianpeticila/grai) | `Active` | Human voice verification engine (`v3.3.0`, `grai-mcp v0.1.6` with 6 tools & OpenAI ChatGPT Plugin). 643 KB local-first workbench, binary PASS/FAIL style gate (9 structural rules plus $CV \ge 0.32$), Unicode/homoglyph gate, ECDSA P-256 seals (`/verify/:hash`), 36 `/vs/` comparisons, listed on [SaaSHub](https://www.saashub.com/grai-page-alternatives). | [grai.page](https://grai.page) · [Plugin](https://grai.page/try) |
 | [**`hydra`**](https://github.com/adrianpeticila/hydra) | `Active` | Hydra Marketing Engine. 16 deterministic brand, copy, and developer gates for brand sanity, editorial gating, and cognitive tension analysis. MIT. | [hydra.peticila.ro](https://hydra.peticila.ro) |
 | [**`gorgona`**](https://github.com/adrianpeticila/gorgona) | `Active` | Deterministic guardrail engine (`v0.2.1`, **Zenodo DOI `10.5281/zenodo.25505399`**). 4 core guard engines (Exposure, Isolation, TextCleaner, MemoryGraph), 6 CLI commands, 37/37 tests, 100% Python stdlib. MIT. | [Zenodo DOI](https://doi.org/10.5281/zenodo.25505399) |
 | [**`peticila.ro`**](https://github.com/adrianpeticila/peticila.ro) | `Active` | Canonical digital home, case studies, entity graph (Wikidata `Q140362129`, ORCID `0009-0005-9601-9527`, Zenodo, Hugging Face), essays, and Nemesis LI grader. | [peticila.ro](https://peticila.ro) |
@@ -231,7 +231,7 @@ Canonical:  https://peticila.ro | Wikidata: Q140362129 | daemon.md
 - **Verified Web Properties**:
   - [`peticila.ro`](https://peticila.ro): Personal Hub, Case Studies & Essays
   - [`aah.monster`](https://aah.monster): Brand Strategy Studio & Diagnostic Tools ([Gaia Code](https://aah.monster/gaia-code/) · [Eos MCP](https://aah.monster/eos-mcp/) · [Positioning MCP](https://aah.monster/mcp/))
-  - [`grai.page`](https://grai.page): grai: Human Voice Verification & 8-Rule Cadence Engine
+  - [`grai.page`](https://grai.page): grai: Human Voice Verification & 9-Rule Cadence Engine
   - [`github.com/adrianpeticila/grai-gate-action`](https://github.com/adrianpeticila/grai-gate-action): grai-gate: CI/CD, pre-commit & PyPI Markdown Style Gate
   - [`aponia.ro`](https://aponia.ro): Independent Psychotherapy Portal ([app.aponia.ro](https://app.aponia.ro) · [Rhea Audit](https://aponia.ro/rhea/))
   - [`aiforbabies.pages.dev`](https://aiforbabies.pages.dev): AI Engineering Suite & Early Cognitive Apps
