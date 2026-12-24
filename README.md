@@ -35,7 +35,7 @@
 
 | Demo-to-Proposal Conversion | Average Deal Size (YoY) | Enterprise Pilot Signed |
 | :--- | :--- | :--- |
-| **22% → 38%**<br />After repositioning a software product for Europe (~30% attributed to positioning). ([Case 05](https://peticila.ro/work/)) | **+31%**<br />Year-on-year lift after repositioning an IT outsourcing provider. ([Case 07](https://peticila.ro/work/)) | **8 weeks**<br />After rewriting the core message for a German healthtech product. ([Case 08](https://peticila.ro/work/)) |
+| **22% → 38%**<br />After repositioning a software product for Europe (~30% attributed to positioning). ([Case 05](https://peticila.ro/work/#case-05)) | **+31%**<br />Year-on-year lift after repositioning an IT outsourcing provider. ([Case 07](https://peticila.ro/work/#case-07)) | **8 weeks**<br />After rewriting the core message for a German healthtech product. ([Case 08](https://peticila.ro/work/#case-08)) |
 
 **Press & Archive:** Featured in [IdeaMensch](https://peticila.ro/press/) and [Authority Magazine](https://medium.com/authority-magazine/guardians-of-ai-adrian-m-peticila-of-grai-and-aah-monster-on-how-ai-leaders-are-keeping-ai-safe-86d46afe2804). Full anonymised case studies at [peticila.ro/work/](https://peticila.ro/work/).
 
