@@ -319,13 +319,3 @@ The verified digital presence, machine-readable identity endpoints, and disambig
   - [SoundCloud](https://soundcloud.com/adrian-m-peticila) · [YouTube](https://www.youtube.com/@adrianpeticila) · [Instagram](https://www.instagram.com/adrian.peticila/) · [Threads](https://www.threads.com/@adrian.peticila) · [Facebook](https://www.facebook.com/adrian.peticila/)
 
 </details>
-
----
-
-## ⚡ Activity & Shipping Cadence
-
-<div align="center">
-
-![Adrian's contribution snake](https://raw.githubusercontent.com/adrianpeticila/adrianpeticila/output/snake.svg)
-
-</div>
