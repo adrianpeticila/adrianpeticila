@@ -31,13 +31,15 @@
 
 ## Proof: Outcomes First, Then Live Systems
 
+**Empirical Research & Shipped Systems:** 134,522 LinkedIn posts audited across 1,499 profiles (2023 to 2026) powering [grai](https://grai.page), OpenAI-approved [grai-mcp](https://grai.page/try), and [Gorgona](https://github.com/adrianpeticila/gorgona) (Zenodo DOI [`10.5281/zenodo.25505399`](https://doi.org/10.5281/zenodo.25505399)).
+
 | Demo-to-Proposal Conversion | Average Deal Size (YoY) | Enterprise Pilot Signed |
 | :--- | :--- | :--- |
-| **22% → 38%**<br />After repositioning a software product for Europe (~30% attributed to positioning). | **+31%**<br />Year-on-year lift after repositioning an IT outsourcing provider. | **8 weeks**<br />After rewriting the core message for a German healthtech product. |
+| **22% → 38%**<br />After repositioning a software product for Europe (~30% attributed to positioning). ([Case 05](https://peticila.ro/work/)) | **+31%**<br />Year-on-year lift after repositioning an IT outsourcing provider. ([Case 07](https://peticila.ro/work/)) | **8 weeks**<br />After rewriting the core message for a German healthtech product. ([Case 08](https://peticila.ro/work/)) |
 
-**Press & Archive:** Featured in [IdeaMensch](https://peticila.ro/press/) and [Authority Magazine](https://medium.com/authority-magazine/guardians-of-ai-adrian-m-peticila-of-grai-and-aah-monster-on-how-ai-leaders-are-keeping-ai-safe-86d46afe2804). Full client case studies at [peticila.ro/work/](https://peticila.ro/work/).
+**Press & Archive:** Featured in [IdeaMensch](https://peticila.ro/press/) and [Authority Magazine](https://medium.com/authority-magazine/guardians-of-ai-adrian-m-peticila-of-grai-and-aah-monster-on-how-ai-leaders-are-keeping-ai-safe-86d46afe2804). Full anonymised case studies at [peticila.ro/work/](https://peticila.ro/work/).
 
-**Verifiable Software:** [grai.page](https://grai.page) (writing verification software, listed on [SaaSHub](https://www.saashub.com/grai-page-alternatives)), [Hydra](https://hydra.peticila.ro) (15 live marketing and copy diagnostics), [Gorgona](https://github.com/adrianpeticila/gorgona) (open-source AI coding guardrails, Zenodo DOI [`10.5281/zenodo.25505399`](https://doi.org/10.5281/zenodo.25505399)), and [aponia.ro](https://aponia.ro) (clinical scheduling portal).
+**Verifiable Software:** [Hydra](https://hydra.peticila.ro) (16 deterministic brand, copy, and developer gates) and [aponia.ro](https://aponia.ro) (clinical scheduling portal), alongside [grai.page](https://grai.page) and [Gorgona](https://github.com/adrianpeticila/gorgona).
 
 ---
 
@@ -46,8 +48,8 @@
 | Track | What It Solves | Start Here |
 | :--- | :--- | :--- |
 | **01. Brand & Positioning** | **Aah, Monster!**: Brand strategy, personal branding, and positioning for founders, B2B teams, and consumer brands tired of being easy to overlook. | [aah.monster →](https://aah.monster)<br />[Case studies →](https://peticila.ro/work/) |
-| **02. Marketing Systems** | **Hydra** (15 free marketing and copy tools) and **AAH Diagnostic Suite** (9 async B2B tools for funnel leaks, AI search visibility, pricing consistency, and GA4 attribution). | [hydra.peticila.ro →](https://hydra.peticila.ro)<br />[answer.aah.monster →](https://answer.aah.monster/) |
-| **03. Voice & AI Software** | **grai** (catches AI writing patterns and verifies human voice, listed on [SaaSHub](https://www.saashub.com/grai-page-alternatives)) and **Gorgona** (zero-dependency runtime guardrails for AI coding agents). | [grai.page →](https://grai.page)<br />[gorgona (Zenodo) →](https://doi.org/10.5281/zenodo.25505399) |
+| **02. Marketing Systems** | **Hydra** (16 deterministic brand, copy, and developer gates) and **AAH Diagnostic Suite** (9 async B2B tools for funnel leaks, AI search visibility, pricing consistency, and GA4 attribution). | [hydra.peticila.ro →](https://hydra.peticila.ro)<br />[answer.aah.monster →](https://answer.aah.monster/) |
+| **03. Voice & AI Software** | **grai** (catches AI writing patterns and verifies human voice) and **Gorgona** (zero-dependency runtime guardrails for AI coding agents). | [grai.page →](https://grai.page)<br />[gorgona (Zenodo) →](https://doi.org/10.5281/zenodo.25505399) |
 
 ---
 
@@ -109,7 +111,7 @@ Books: [*Fear is the Brand Killer*](https://www.amazon.com/dp/B0H8Q8CFWK) ([Amaz
 | :--- | :---: | :--- | :--- |
 | [**`aah.monster`**](https://github.com/adrianpeticila/aah.monster) | `Active` | Brand strategy and personal branding studio, 9 B2B diagnostic tools (`*.aah.monster`), Positioning MCP, Daemon API, and press proof. | [aah.monster](https://aah.monster) |
 | [**`grai`**](https://github.com/adrianpeticila/grai) | `Active` | Human voice verification engine (`v3.3.0`, `grai-mcp v0.1.6` with 6 tools & OpenAI ChatGPT Plugin). 643 KB local-first workbench, binary PASS/FAIL style gate (8 rules plus $CV \ge 0.32$), Unicode/homoglyph gate, ECDSA P-256 seals (`/verify/:hash`), 35+ `/vs/` comparisons, listed on [SaaSHub](https://www.saashub.com/grai-page-alternatives). | [grai.page](https://grai.page) · [Plugin](https://grai.page/try) |
-| [**`hydra`**](https://github.com/adrianpeticila/hydra) | `Active` | Hydra Marketing Engine. 15 deterministic micro-tools for brand sanity, editorial gating, and cognitive tension analysis. MIT. | [hydra.peticila.ro](https://hydra.peticila.ro) |
+| [**`hydra`**](https://github.com/adrianpeticila/hydra) | `Active` | Hydra Marketing Engine. 16 deterministic brand, copy, and developer gates for brand sanity, editorial gating, and cognitive tension analysis. MIT. | [hydra.peticila.ro](https://hydra.peticila.ro) |
 | [**`gorgona`**](https://github.com/adrianpeticila/gorgona) | `Active` | Deterministic guardrail engine (`v0.2.1`, **Zenodo DOI `10.5281/zenodo.25505399`**). 4 core guard engines (Exposure, Isolation, TextCleaner, MemoryGraph), 6 CLI commands, 37/37 tests, 100% Python stdlib. MIT. | [Zenodo DOI](https://doi.org/10.5281/zenodo.25505399) |
 | [**`peticila.ro`**](https://github.com/adrianpeticila/peticila.ro) | `Active` | Canonical digital home, case studies, entity graph (Wikidata `Q140362129`, ORCID `0009-0005-9601-9527`, Zenodo, Hugging Face), essays, and Nemesis LI grader. | [peticila.ro](https://peticila.ro) |
 | [**`grai-gate-action`**](https://github.com/adrianpeticila/grai-gate-action) | `Active` | Free deterministic style gate for markdown (`v0.2.1`). GitHub Action, PyPI, pre-commit. v2 validation: 7/63 model docs flagged, 3/58 human docs. MIT. | [Marketplace](https://github.com/marketplace/actions/grai-gate) |
@@ -176,7 +178,7 @@ Canonical:  https://peticila.ro | Wikidata: Q140362129 | daemon.md
 </details>
 
 <details>
-<summary><strong>Core Philosophy, Books &amp; Hydra 15 Modules</strong></summary>
+<summary><strong>Core Philosophy, Books &amp; Hydra Modules</strong></summary>
 
 <br />
 
@@ -211,7 +213,7 @@ Canonical:  https://peticila.ro | Wikidata: Q140362129 | daemon.md
 </details>
 
 <details>
-<summary><strong>Canonical Identity, Knowledge Graph &amp; Web Presence (Wikidata, ORCID, Zenodo, SaaSHub)</strong></summary>
+<summary><strong>Canonical Identity, Knowledge Graph &amp; Web Presence (Wikidata, ORCID, Zenodo)</strong></summary>
 
 <br />
 
