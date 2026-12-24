@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.webp" />
-  <img src="assets/hero-light.webp" alt="Adrian M. Peticila: Uncliché your brand. Make your difference obvious." width="100%" />
+  <img src="assets/hero-light.webp" alt="Adrian M. Peticila, Brand Strategist and Marketing Systems Architect: Uncliché your brand. Make your difference obvious. Brand strategy, marketing systems, and software built to win customers, not decorate decks." width="100%" />
 </picture>
 
 <br /><br />
@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <a href="https://aah.monster/brand-audit/"><img src="https://img.shields.io/badge/Fix%20Why%20Buyers%20Ghost%20You%20%C2%B7%20%E2%82%AC199-C82820?style=for-the-badge" alt="Fix Why Buyers Ghost You · €199" /></a>
+  <a href="https://aah.monster/brand-audit/"><img src="https://img.shields.io/badge/Make%20Your%20Difference%20Obvious%20%C2%B7%20%E2%82%AC199-C82820?style=for-the-badge" alt="Make Your Difference Obvious · €199" /></a>
   <a href="https://grai.page/ai-tells/"><img src="https://img.shields.io/badge/Stop%20Sounding%20Like%20an%20AI%20%C2%B7%20Free-141413?style=for-the-badge" alt="Stop Sounding Like an AI · Free" /></a>
 </p>
 
@@ -29,47 +29,58 @@
 
 ---
 
-## Who I help → What I build → Proof
+## Proof: Outcomes First, Then Live Systems
 
-### Who I help
-Founders, B2B tech teams, and brands with real traction but diluted positioning. Losing on price, clarity, and AI search. They have team plus AI tools plus CRM plus content plus outbound, but as disconnected islands.
+| Demo-to-Proposal Conversion | Average Deal Size (YoY) | Enterprise Pilot Signed |
+| :--- | :--- | :--- |
+| **22% → 38%**<br />After repositioning a software product for Europe (~30% attributed to positioning). | **+31%**<br />Year-on-year lift after repositioning an IT outsourcing provider. | **8 weeks**<br />After rewriting the core message for a German healthtech product. |
 
-### What I build
-brand → positioning → gates → AI → automation → measurement, a deterministic system. [grai](https://grai.page) is the deterministic cadence gate and ECDSA proof engine for human voice (8 mechanical rules, 0.32 CV floor, MCP server, and local-first workbench). [aponia.ro](https://aponia.ro) is the practice management and anti-no-show scheduling portal for independent psychotherapists in Romania. Hydra is the shelf of 16 deterministic gates (Chasm, Slop, Canon, Aeolus, Roast, Deck) on [hydra.peticila.ro](https://hydra.peticila.ro). Gorgona is the deterministic guardrail engine that stops runaway AI coding agents (sub-10ms cold start, zero dependencies, 4 guard engines).
+**Press & Archive:** Featured in [IdeaMensch](https://peticila.ro/press/) and [Authority Magazine](https://medium.com/authority-magazine/guardians-of-ai-adrian-m-peticila-of-grai-and-aah-monster-on-how-ai-leaders-are-keeping-ai-safe-86d46afe2804). Full client case studies at [peticila.ro/work/](https://peticila.ro/work/).
 
-### Proof
-Live systems, not slides. [grai.page](https://grai.page) is independently approved on [SaaSHub](https://www.saashub.com/grai-page-alternatives) and runs a public ECDSA proof registry (`/verify/:hash`). Hydra ships 16 live gates (48 commits on main). Gorgona v0.2.1 (archived on Zenodo, DOI `10.5281/zenodo.25505399`) ships 4 core guard engines, 6 CLI commands, and 37/37 passing tests with 100% Python stdlib. See System status below for verifiable live values.
-
-<p align="center">
-  <a href="https://aah.monster/brand-audit/"><img src="https://img.shields.io/badge/Stop%20Competing%20on%20Price%20%C2%B7%20%E2%82%AC199-C82820?style=for-the-badge" alt="Stop Competing on Price · €199" /></a>
-  <a href="https://grai.page/ai-tells/"><img src="https://img.shields.io/badge/Remove%20AI%20Tells%20in%2030%20Seconds%20%C2%B7%20Free-141413?style=for-the-badge" alt="Remove AI Tells in 30 Seconds · Free" /></a>
-</p>
+**Verifiable Software:** [grai.page](https://grai.page) (writing verification software, listed on [SaaSHub](https://www.saashub.com/grai-page-alternatives)), [Hydra](https://hydra.peticila.ro) (15 live marketing and copy diagnostics), [Gorgona](https://github.com/adrianpeticila/gorgona) (open-source AI coding guardrails, Zenodo DOI [`10.5281/zenodo.25505399`](https://doi.org/10.5281/zenodo.25505399)), and [aponia.ro](https://aponia.ro) (clinical scheduling portal).
 
 ---
 
-## Pricing ladder → enter where you are
+## Three Ways to Work Together
 
-All prices verified live 2026-12-24 from [aah.monster](https://aah.monster) and [grai.page](https://grai.page). Roast is $19 USD.
+| Track | What It Solves | Start Here |
+| :--- | :--- | :--- |
+| **01. Brand & Positioning** | **Aah, Monster!**: Brand strategy, personal branding, and positioning for founders, B2B teams, and consumer brands tired of being easy to overlook. | [aah.monster →](https://aah.monster)<br />[Case studies →](https://peticila.ro/work/) |
+| **02. Marketing Systems** | **Hydra** (15 free marketing and copy tools) and **AAH Diagnostic Suite** (9 async B2B tools for funnel leaks, AI search visibility, pricing consistency, and GA4 attribution). | [hydra.peticila.ro →](https://hydra.peticila.ro)<br />[answer.aah.monster →](https://answer.aah.monster/) |
+| **03. Voice & AI Software** | **grai** (catches AI writing patterns and verifies human voice, listed on [SaaSHub](https://www.saashub.com/grai-page-alternatives)) and **Gorgona** (zero-dependency runtime guardrails for AI coding agents). | [grai.page →](https://grai.page)<br />[gorgona (Zenodo) →](https://doi.org/10.5281/zenodo.25505399) |
+
+---
+
+## Full Catalog, Technical Proof & Deep Dives
+
+<details>
+<summary><strong>Pricing &amp; Full Offer Index (Aah, Monster!, grai, 9 B2B Diagnostics, Books)</strong></summary>
+
+<br />
+
+### Brand, Positioning & Software Offers
+
+Source: [aah.monster](https://aah.monster) and [grai.page](https://grai.page). Roast is $19 USD.
 
 | Step | Product | Who it is for | Price | Link |
 | :--- | :--- | :--- | :---: | :---: |
 | `Free` | [Nemesis LI](https://peticila.ro/nemesis-li/) plus [Slop Detector](https://hydra.peticila.ro/slop/) plus [Roast](https://hydra.peticila.ro/roast/) (free tier) | Anyone testing the standard in 2 min | **€0** | [Try →](https://peticila.ro/nemesis-li/) |
 | `Free` | [Chasm](https://hydra.peticila.ro/chasm/) / [Canon](https://hydra.peticila.ro/canon/) / [Tyche](https://hydra.peticila.ro/tyche/) / [Cadmus](https://hydra.peticila.ro/cadmus/) / [Aeolus](https://hydra.peticila.ro/aeolus/) | Teams shipping AI content or code without guardrails | **€0** | [Live →](https://hydra.peticila.ro) |
 | `Entry` | [Homepage Roaster](https://hydra.peticila.ro/roast/) (full unlock) | Homepages that do not convert | **$19** | [Roast →](https://hydra.peticila.ro/roast/) |
-| `Free` | [AI Tell Checker](https://grai.page/ai-tells/) (browser, no account) | Writers checking a draft against the twelve Wikipedia patterns | **€0** | [Check →](https://grai.page/ai-tells/) |
+| `Free` | [AI Tell Checker](https://grai.page/ai-tells/) (browser, no account) | Writers checking a draft against twelve Wikipedia AI patterns | **€0** | [Check →](https://grai.page/ai-tells/) |
 | `Free` | [grai-gate](https://github.com/adrianpeticila/grai-gate-action) (GitHub Action, PyPI, pre-commit) | Docs and CI teams checking markdown | **€0** | [GitHub →](https://github.com/adrianpeticila/grai-gate-action) |
 | `Free` | [grai-mcp](https://grai.page/mcp) (MCP server, PyPI, official MCP Registry, Docker) | Coding agents that gate drafts before shipping | **€0** | [MCP →](https://grai.page/mcp) |
-| `Engine` | [grai](https://grai.page) (v3.3.0: Free scorer & gate, Solo-Boutique $490/yr, Agency Annual $790/yr, Q1 Founding Fleet $3,500/quarter) | The gatekeeper and proof engine for human voice. Binary style gate + ECDSA signed audit cards | **$0 to $3,500** | [grai.page →](https://grai.page) |
-| `Diagnostic` | [Personal Brand Audit](https://aah.monster/brand-audit/), async 48 to 72h | Founder or C-level with unclear message | **€199** | [Audit →](https://aah.monster/brand-audit/) |
+| `Engine` | [grai](https://grai.page) (v3.3.0: Free scorer, Solo-Boutique $490/yr, Agency Annual $790/yr, Q1 Founding Fleet $3,500/quarter) | Human voice verification and signed audit cards | **$0 to $3,500** | [grai.page →](https://grai.page) |
+| `Diagnostic` | [Personal Brand Audit](https://aah.monster/brand-audit/), async 48 to 72h | Founder or executive with unclear message | **€199** | [Audit →](https://aah.monster/brand-audit/) |
 | `Asset` | [Voice Fingerprint](https://aah.monster/voice-fingerprint/) | Teams paying for invisible writing | **€249** | [Voice →](https://aah.monster/voice-fingerprint/) |
-| `Rebuild` | [Positioning Sprint](https://aah.monster/positioning-sprint/), 5 days | B2B that sounds like everyone | **€499** | [Sprint →](https://aah.monster/positioning-sprint/) |
+| `Rebuild` | [Positioning Sprint](https://aah.monster/positioning-sprint/), 5 days | Brands that sound like everyone else | **€499** | [Sprint →](https://aah.monster/positioning-sprint/) |
 | `System` | [AI Executive System](https://aah.monster/ai-executive/) | Executive who became the bottleneck | **€1,500** | [AES →](https://aah.monster/ai-executive/) |
 | `Scale` | [The Monster Job](https://aah.monster/the-monster-job/), 4 weeks | Full personal brand transformation | **€2,500** | [Monster →](https://aah.monster/the-monster-job/) |
 | `Scale` | [Monster on Retainer](https://aah.monster/monster-retainer/) | Ongoing brand system | **€2,000/mo** | [Retainer →](https://aah.monster/monster-retainer/) |
 
-### B2B Diagnostic Suite (`*.aah.monster`)
+### AAH Diagnostic Suite (`*.aah.monster`)
 
-Nine small tools that find what dashboards miss. Free pre-checks run in the browser; paid audits and subscriptions apply the fix. Async only, zero calls.
+Nine small B2B tools that find what dashboards miss. Free pre-checks run in the browser; paid audits and subscriptions apply the fix. Async only, zero calls.
 
 | Tool | What it does | Pricing | Link |
 | :--- | :--- | :---: | :---: |
@@ -83,64 +94,25 @@ Nine small tools that find what dashboards miss. Free pre-checks run in the brow
 | **MiCA by aah** | Pre-checks crypto marketing drafts against 8 MiCA rules in the browser (not legal advice) | Free pre-check · Waitlist | [mica.aah.monster →](https://mica.aah.monster/) |
 | **Claims by aah** | Scans EU compliance and product pages for stale or unclear claims against a sourced regulatory timeline (not legal advice) | Free scan · Audit EUR 149 | [claims.aah.monster →](https://claims.aah.monster/) |
 
-Plus books: [*Fear is the Brand Killer*](https://www.amazon.com/dp/B0H8Q8CFWK) ([Amazon](https://www.amazon.com/dp/B0H8Q8CFWK) · [Google Play](https://play.google.com/store/books/details?id=QxLzEQAAQBAJ)) €49, [*The Ultimate Personal Branding Manual*](https://www.amazon.com/dp/B0H8KGRPXG) ([Amazon](https://www.amazon.com/dp/B0H8KGRPXG) · [Google Play](https://play.google.com/store/books/details?id=KxLzEQAAQBAJ)) €97. Gorgona GEO Deploy and Hydra Firewall are bespoke, quoted per scope.
+Books: [*Fear is the Brand Killer*](https://www.amazon.com/dp/B0H8Q8CFWK) ([Amazon](https://www.amazon.com/dp/B0H8Q8CFWK) · [Google Play](https://play.google.com/store/books/details?id=QxLzEQAAQBAJ)) €49, [*The Ultimate Personal Branding Manual*](https://www.amazon.com/dp/B0H8KGRPXG) ([Amazon](https://www.amazon.com/dp/B0H8KGRPXG) · [Google Play](https://play.google.com/store/books/details?id=KxLzEQAAQBAJ)) €97. Gorgona GEO Deploy and Hydra Firewall are bespoke, quoted per scope.
 
-### Funnel that actually converts
-Free gate (2 min) → sees your standard → €199 audit (async) → €499 sprint → €1,500 AI Executive System → €2,500 Monster Job → €2,000/mo retainer. Each step hands you a document you can use.
+</details>
 
-<p align="center">
-  <a href="https://answer.aah.monster/"><img src="https://img.shields.io/badge/See%20Why%20AI%20Cites%20Competitors%20%C2%B7%20Free-141413?style=for-the-badge" alt="See Why AI Cites Competitors · Free" /></a>
-  <a href="https://aah.monster/brand-audit/"><img src="https://img.shields.io/badge/Stop%20Sounding%20Like%20Everyone%20Else%20%C2%B7%20%E2%82%AC199-C82820?style=for-the-badge" alt="Stop Sounding Like Everyone Else · €199" /></a>
-</p>
+<details>
+<summary><strong>Public Repositories &amp; Live System Status (All 12 Repos)</strong></summary>
 
----
-
-## System status → live, not promised
-
-If you are technical, verify it. If you are not, skip it. This table is for the second buyer, not the first.
-
-| What | Live value | Source | Link |
-| :--- | :--- | :--- | :---: |
-| Gates live | 16 on hydra.peticila.ro (incl. bullshit-detector) | curl 2026-12-24 | [Live →](https://hydra.peticila.ro) |
-| Hydra main | 48 commits | GitHub API | [Commits →](https://github.com/adrianpeticila/hydra) |
-| grai v3.3.0 | 643 KB local-first workbench, binary PASS/FAIL style gate (8 rules + CV >= 0.32), Unicode/homoglyph gate, shared ECDSA P-256 audit cards, live registry seals (`/verify/:hash`), approved on SaaSHub | grai.page + SaaSHub | [SaaSHub →](https://www.saashub.com/grai-page-alternatives) |
-| grai-mcp v0.1.6 | 6 MCP tools, PyPI (`grai-mcp`), Official MCP Registry, remote `/api/mcp` & OpenAI ChatGPT Plugin | PyPI + OpenAI | [Plugin →](https://grai.page/try) |
-| Gorgona v0.2.1 | 4 guard engines, 6 CLI commands, 37/37 tests, Zenodo DOI `10.5281/zenodo.25505399` | Zenodo + stdlib | [DOI →](https://doi.org/10.5281/zenodo.25505399) |
-| Profile | 13 original public repos (42 incl. forks), 120 followers | api.github.com | [Profile →](https://github.com/adrianpeticila) |
-| Nemesis LI | LinkedIn profile grader + instant Stripe checkout | peticila.ro | [Nemesis →](https://peticila.ro/nemesis-li/) |
-| Daemon | daemon.md + daemon-data.json 200 OK, v1.0 | curl + json | [JSON →](https://peticila.ro/daemon-data.json) |
-
-Not social proof. System proof. For the buyer who checks before wiring €2,500.
-
-### Archived Research & Software (Zenodo / ORCID)
-
-All archived releases are anchored to **ORCID [`0009-0005-9601-9527`](https://orcid.org/0009-0005-9601-9527)** and **Wikidata [`Q140362129`](https://www.wikidata.org/wiki/Q140362129)** for unambiguous attribution.
-
-| Work | Version | Concept DOI (All Versions) | Version DOI | License |
-| :--- | :---: | :--- | :--- | :---: |
-| [**`gorgona`**](https://github.com/adrianpeticila/gorgona): Deterministic Zero-Dependency Runtime Guardrails for Multi-Agent Workflows | `v0.2.1` | [![Zenodo DOI 10.5281/zenodo.25505399](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25505399-141413?logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25505399) | [`10.5281/zenodo.25505400`](https://doi.org/10.5281/zenodo.25505400) | MIT |
-
-*Note: Independent software engineering work by Adrian M. Peticila. Unrelated to horticultural science or civil engineering publications by similarly named authors.*
-
-<p align="center">
-  <a href="https://www.saashub.com/grai-page-alternatives"><img src="https://img.shields.io/badge/Verify%20Before%20You%20Trust%20%C2%B7%20SaaSHub-C82820?style=for-the-badge" alt="Verify Before You Trust · SaaSHub" /></a>
-  <a href="https://doi.org/10.5281/zenodo.25505399"><img src="https://img.shields.io/badge/Inspect%20Working%20Code%2C%20Not%20Slides%20%C2%B7%20Zenodo-141413?style=for-the-badge" alt="Inspect Working Code, Not Slides · Zenodo" /></a>
-</p>
-
----
-
-## Public Repositories
+<br />
 
 ### Active Flagship
 
 | Repository | Status | Focus & Architecture | Live Deployment |
 | :--- | :---: | :--- | :--- |
-| [**`grai`**](https://github.com/adrianpeticila/grai) | `Active` | The gatekeeper and proof engine for human voice (commercial workbench `v3.3.0`, `grai-mcp v0.1.6` with 6 tools & OpenAI ChatGPT Plugin). MIT 5-file instruction harness, binary PASS/FAIL style gate (8 rules plus $CV \ge 0.32$), Unicode/homoglyph gate, ECDSA P-256 seals (`/verify/:hash`), and 35+ `/vs/` comparisons. | [grai.page](https://grai.page) · [Plugin](https://grai.page/try) |
-| [**`grai-gate-action`**](https://github.com/adrianpeticila/grai-gate-action) | `Active` | Free deterministic style gate for markdown (`v0.2.1`). GitHub Action, PyPI, pre-commit. v2 validation: 7/63 model docs flagged, 3/58 human docs. MIT. | [Marketplace](https://github.com/marketplace/actions/grai-gate) |
+| [**`aah.monster`**](https://github.com/adrianpeticila/aah.monster) | `Active` | Brand strategy and personal branding studio, 9 B2B diagnostic tools (`*.aah.monster`), Positioning MCP, Daemon API, and press proof. | [aah.monster](https://aah.monster) |
+| [**`grai`**](https://github.com/adrianpeticila/grai) | `Active` | Human voice verification engine (`v3.3.0`, `grai-mcp v0.1.6` with 6 tools & OpenAI ChatGPT Plugin). 643 KB local-first workbench, binary PASS/FAIL style gate (8 rules plus $CV \ge 0.32$), Unicode/homoglyph gate, ECDSA P-256 seals (`/verify/:hash`), 35+ `/vs/` comparisons, listed on [SaaSHub](https://www.saashub.com/grai-page-alternatives). | [grai.page](https://grai.page) · [Plugin](https://grai.page/try) |
+| [**`hydra`**](https://github.com/adrianpeticila/hydra) | `Active` | Hydra Marketing Engine. 15 deterministic micro-tools for brand sanity, editorial gating, and cognitive tension analysis. MIT. | [hydra.peticila.ro](https://hydra.peticila.ro) |
 | [**`gorgona`**](https://github.com/adrianpeticila/gorgona) | `Active` | Deterministic guardrail engine (`v0.2.1`, **Zenodo DOI `10.5281/zenodo.25505399`**). 4 core guard engines (Exposure, Isolation, TextCleaner, MemoryGraph), 6 CLI commands, 37/37 tests, 100% Python stdlib. MIT. | [Zenodo DOI](https://doi.org/10.5281/zenodo.25505399) |
-| [**`hydra`**](https://github.com/adrianpeticila/hydra) | `Active` | Hydra B2B Marketing Engine (`48` commits). 16 deterministic micro-tools for brand sanity, editorial gating, and cognitive tension analysis. MIT. | [hydra.peticila.ro](https://hydra.peticila.ro) |
-| [**`aah.monster`**](https://github.com/adrianpeticila/aah.monster) | `Active` | Contrarian B2B brand strategy studio, 9 diagnostic tools (`*.aah.monster`), Positioning MCP, Daemon API, and press proof (IdeaMensch, Authority Magazine). | [aah.monster](https://aah.monster) |
-| [**`peticila.ro`**](https://github.com/adrianpeticila/peticila.ro) | `Active` | Canonical digital home & entity graph (Wikidata `Q140362129`, ORCID `0009-0005-9601-9527`, Zenodo, Hugging Face), brand engineering essays, and Nemesis LI grader. | [peticila.ro](https://peticila.ro) |
+| [**`peticila.ro`**](https://github.com/adrianpeticila/peticila.ro) | `Active` | Canonical digital home, case studies, entity graph (Wikidata `Q140362129`, ORCID `0009-0005-9601-9527`, Zenodo, Hugging Face), essays, and Nemesis LI grader. | [peticila.ro](https://peticila.ro) |
+| [**`grai-gate-action`**](https://github.com/adrianpeticila/grai-gate-action) | `Active` | Free deterministic style gate for markdown (`v0.2.1`). GitHub Action, PyPI, pre-commit. v2 validation: 7/63 model docs flagged, 3/58 human docs. MIT. | [Marketplace](https://github.com/marketplace/actions/grai-gate) |
 
 ### Live / Maintenance & Utility Archive
 
@@ -153,9 +125,22 @@ All archived releases are anchored to **ORCID [`0009-0005-9601-9527`](https://or
 | [**`llmstxt-generator`**](https://github.com/adrianpeticila/llmstxt-generator) | `Moved` | AI-native `llms.txt` documentation builder. Moved into `aah.monster` tools. | [aah.monster/tools/llms-generator](https://aah.monster/tools/llms-generator/) |
 | [**`adrianpeticila`**](https://github.com/adrianpeticila/adrianpeticila) | `Meta` | Canonical identity repository and profile landing page. | [adrianpeticila](https://github.com/adrianpeticila) |
 
----
+### Archived Research & Software (Zenodo / ORCID)
 
-## Technical Arsenal & Stack
+All archived releases are anchored to **ORCID [`0009-0005-9601-9527`](https://orcid.org/0009-0005-9601-9527)** and **Wikidata [`Q140362129`](https://www.wikidata.org/wiki/Q140362129)**.
+
+| Work | Version | Concept DOI (All Versions) | Version DOI | License |
+| :--- | :---: | :--- | :--- | :---: |
+| [**`gorgona`**](https://github.com/adrianpeticila/gorgona): Deterministic Zero-Dependency Runtime Guardrails for Multi-Agent Workflows | `v0.2.1` | [![Zenodo DOI 10.5281/zenodo.25505399](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25505399-141413?logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25505399) | [`10.5281/zenodo.25505400`](https://doi.org/10.5281/zenodo.25505400) | MIT |
+
+*Note: Independent software engineering work by Adrian M. Peticila. Unrelated to horticultural science or civil engineering publications by similarly named authors.*
+
+</details>
+
+<details>
+<summary><strong>Technical Stack &amp; whoami (Python, TypeScript, Go, Cloudflare Workers, FastMCP)</strong></summary>
+
+<br />
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-141413?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
@@ -183,85 +168,57 @@ All archived releases are anchored to **ORCID [`0009-0005-9601-9527`](https://or
 └─$ whoami --verbose
 Name:       Adrian M. Peticila
 Role:       Brand Strategist & Marketing Systems Architect
-Expertise:  Deterministic AI Tooling | Multi-Agent B2B Marketing Systems | GEO
+Expertise:  Brand Positioning | Marketing Systems | Deterministic AI Tooling | GEO
 Protocols:  Model Context Protocol (MCP) | Generative Engine Optimization (GEO)
 Canonical:  https://peticila.ro | Wikidata: Q140362129 | daemon.md
 ```
 
----
-
-## Deep-Dive Drawers
+</details>
 
 <details>
-<summary><strong>Core Philosophy &amp; Operating Model</strong></summary>
+<summary><strong>Core Philosophy, Books &amp; Hydra 15 Modules</strong></summary>
 
 <br />
 
-- **Marketing as an Engineering Discipline**: Modern growth systems must be deterministic, auditable, and resilient. Strategy without verifiable architecture is merely wishful thinking.
-- **Brand as an Anti-Fragile Moat**: Long-term positioning beats temporary acquisition arbitrage. True differentiation creates pricing power and cognitive monopoly.
-- **Zero-Slop Execution**: In an era of infinite synthetic content, high signal and radical editorial gating are the only sustainable competitive advantages.
-- **Generative Engine Optimization (GEO)**: Structuring authoritative entity data, schema markup, and knowledge graphs so AI search engines cite your brands as primary truth.
+### Operating Model
+- **Marketing as an Engineering Discipline**: Growth systems must be auditable and resilient. Strategy without verifiable execution is wishful thinking.
+- **Brand as Differentiation**: Long-term positioning beats temporary acquisition arbitrage and price wars.
+- **Zero-Slop Execution**: In an era of infinite synthetic content, high signal and editorial gating are the real moat.
+- **How I Use GitHub**: Not a dev portfolio. An archive of working systems and versioned gates I actually run. See [daemon.md](https://aah.monster/daemon/) for AI parseable directives.
+
+### Books & Core Intellectual Influences
+1. **David Ogilvy** (*Ogilvy on Advertising*, *Confessions of an Advertising Man*)
+2. **Claude Hopkins** (*Scientific Advertising*)
+3. **Robert Cialdini** (*Influence*, *Pre-Suasion*)
+4. **Nassim Nicholas Taleb** (*Antifragile*, *Skin in the Game*, *The Black Swan*)
+5. **Andrej Karpathy** (Software 2.0/3.0, deterministic AI pipelines)
+6. **Daniel Kahneman** (*Thinking, Fast and Slow*)
+7. **Charlie Munger** (*Poor Charlie's Almanack*)
+8. **Al Ries & Jack Trout** (*Positioning: The Battle for Your Mind*)
+
+### Hydra Protocol Modules (`hydra.peticila.ro`)
+- [**Chasm**](https://hydra.peticila.ro/chasm/): Deterministic editorial gate blocking AI slop and corporate filler.
+- [**Tyche**](https://hydra.peticila.ro/tyche/): Executive hook bank and cognitive tension scoring engine.
+- [**Cadmus**](https://hydra.peticila.ro/cadmus/): Content ROI audit and distribution canvas based on high-intent signals.
+- [**Athena**](https://hydra.peticila.ro/athena/): Deterministic OpenGraph and brand asset SVG generator.
+- [**Aeolus**](https://hydra.peticila.ro/aeolus/): Pre-merge branch diff and pre-push auditor for AI coding agents.
+- [**Slop Detector**](https://hydra.peticila.ro/slop/): Lexical marker audit scoring text for predictable generative phrases.
+- [**Canon**](https://hydra.peticila.ro/canon/): Brand canon repository and contradiction detector.
+- [**The Guilt Trip**](https://hydra.peticila.ro/guilt/): Dark pattern and emotional manipulation detector for onboarding and checkout flows.
+- [**Deck Rubric**](https://hydra.peticila.ro/deck/): 11-point pitch deck diagnostic.
+- [**Homepage Roaster**](https://hydra.peticila.ro/roast/): Automated inspection of above-the-fold positioning and conversion friction.
 
 </details>
 
 <details>
-<summary><strong>How I Use GitHub</strong></summary>
+<summary><strong>Canonical Identity, Knowledge Graph &amp; Web Presence (Wikidata, ORCID, Zenodo, SaaSHub)</strong></summary>
 
 <br />
-
-Not a dev portfolio. An archive of systems, auditable, versioned gates I actually run. Every repo: Problem → Live demo → Run in 30s. Strategy stays private, you get the machine, not the ammunition. See [daemon.md](https://aah.monster/daemon/) for AI parseable directives.
-
-</details>
-
-<details>
-<summary><strong>Books &amp; Core Intellectual Influences</strong></summary>
-
-<br />
-
-The intellectual foundations behind the marketing systems, positioning frameworks, and software architectures:
-
-1. **David Ogilvy** (*Ogilvy on Advertising*, *Confessions of an Advertising Man*): Uncompromising consumer respect, research-backed positioning, direct-response accountability, and clarity of thought as an economic driver.
-2. **Claude Hopkins** (*Scientific Advertising*): Deterministic marketing experiments, tracking every coupon and dollar, eliminating subjective vanity in favor of measurable human action.
-3. **Robert Cialdini** (*Influence*, *Pre-Suasion*): Behavioral economics, cognitive triggers, ethical persuasion architectures, social proof dynamics, and commitment/consistency feedback loops.
-4. **Nassim Nicholas Taleb** (*Antifragile*, *Skin in the Game*, *The Black Swan*): Non-linear payoffs, convexity, via negativa (subtractive problem solving), systemic fragility elimination, and mandatory skin in the game.
-5. **Andrej Karpathy**: Deterministic AI pipelines, Software 2.0/3.0 paradigms, clean dataset curation, and relentless reduction of synthetic slop.
-6. **Daniel Kahneman** (*Thinking, Fast and Slow*): Dual-process cognitive theory (System 1 fast heuristic intuition vs System 2 analytical verification), cognitive bias mitigation, and anchoring effects.
-7. **Charlie Munger** (*Poor Charlie's Almanack*): Multidisciplinary mental models, radical inversion ("Invert, always invert"), incentive alignment, and the psychology of human misjudgment.
-8. **Al Ries & Jack Trout** (*Positioning: The Battle for Your Mind*): Radical category design, owning a singular word in the prospect mind, and ruthless focus in hyper-competitive markets.
-
-</details>
-
-<details>
-<summary><strong>Hydra Protocol: Architectural Deep Dive &amp; Modules</strong></summary>
-
-<br />
-
-The Hydra framework comprises deterministic micro-tools running under `hydra.peticila.ro` designed to audit, sharpen, and enforce brand integrity:
-
-- [**Chasm**](https://hydra.peticila.ro/chasm/): Deterministic editorial gate as code. Parses copy against lexical banlists, cadence rules, and corporate filler to block AI slop before publication.
-- [**Tyche**](https://hydra.peticila.ro/tyche/): B2B executive hook bank and cognitive tension scoring engine. Measures unresolved tension and reader curiosity vectors.
-- [**Cadmus**](https://hydra.peticila.ro/cadmus/): Content ROI audit and distribution canvas based on high-intent signals (saves, direct shares, qualified inquiries) rather than vanity impressions.
-- [**Athena**](https://hydra.peticila.ro/athena/): Deterministic OpenGraph and brand asset generator rendering pure vector SVG cards on demand.
-- [**Aeolus**](https://hydra.peticila.ro/aeolus/): Pre-merge branch diff and pre-push auditor built specifically for AI coding agents and automated refactor pipelines.
-- [**Slop Detector**](https://hydra.peticila.ro/slop/): Deterministic marker audit scoring text for predictable generative phrases, semantic inflation, and cadence decay.
-- [**Canon**](https://hydra.peticila.ro/canon/): Brand canon repository and contradiction detector ensuring multi-channel positioning continuity.
-- [**The Guilt Trip**](https://hydra.peticila.ro/guilt/): Dark pattern and emotional manipulation detector inspecting product onboarding flows and checkout funnels.
-- [**Deck Rubric**](https://hydra.peticila.ro/deck/): 11-point pitch deck diagnostic grading narrative tension, market sizing reality, and defensibility moats.
-- [**Homepage Roaster**](https://hydra.peticila.ro/roast/): Automated inspection evaluating above-the-fold value propositions, cognitive friction, and conversion paths.
-
-</details>
-
-<details>
-<summary><strong>Canonical Identity, Knowledge Graph &amp; Web Presence</strong></summary>
-
-<br />
-
-The verified digital presence, machine-readable identity endpoints, and disambiguation nodes across the global knowledge graph:
 
 - **Wikidata Entity**: [`Q140362129`](https://www.wikidata.org/wiki/Q140362129)
 - **ORCID iD**: [`0009-0005-9601-9527`](https://orcid.org/0009-0005-9601-9527)
 - **Zenodo Author Archive**: [`gorgona` v0.2.1: Concept DOI `10.5281/zenodo.25505399`](https://doi.org/10.5281/zenodo.25505399) (Version DOI [`10.5281/zenodo.25505400`](https://doi.org/10.5281/zenodo.25505400))
-- **SaaSHub Verified Listing**: [`grai.page` on SaaSHub](https://www.saashub.com/grai-page-alternatives)
+- **SaaSHub Listing**: [`grai.page` on SaaSHub](https://www.saashub.com/grai-page-alternatives)
 - **Hugging Face**: [`AdrianMPeticila`](https://huggingface.co/AdrianMPeticila)
 - **Published Books**:
   - [*Fear is the Brand Killer*](https://www.amazon.com/dp/B0H8Q8CFWK) ([Amazon](https://www.amazon.com/dp/B0H8Q8CFWK) · [Google Play](https://play.google.com/store/books/details?id=QxLzEQAAQBAJ))
@@ -270,11 +227,11 @@ The verified digital presence, machine-readable identity endpoints, and disambig
   - Machine-readable JSON: [`daemon-data.json`](https://peticila.ro/daemon-data.json)
   - Markdown Specification: [`daemon.md`](https://aah.monster/daemon/)
 - **Verified Web Properties**:
-  - [`peticila.ro`](https://peticila.ro): Personal Hub, Brand Essays & Mental Models
-  - [`grai.page`](https://grai.page): grai: Deterministic Voice DNA & 8-Rule Cadence Engine
-  - [`github.com/adrianpeticila/grai-gate-action`](https://github.com/adrianpeticila/grai-gate-action): grai-gate: Deterministic CI/CD, pre-commit & PyPI Markdown Cadence Gate
-  - [`aah.monster`](https://aah.monster): B2B Brand Strategy Studio & MCP Tooling ([Gaia Code](https://aah.monster/gaia-code/) · [Eos MCP](https://aah.monster/eos-mcp/) · [Positioning MCP](https://aah.monster/mcp/))
-  - [`aponia.ro`](https://aponia.ro): Independent Psychotherapy Portal & Respite Suite ([app.aponia.ro](https://app.aponia.ro) Clinical Portal · [Rhea Audit](https://aponia.ro/rhea/))
+  - [`peticila.ro`](https://peticila.ro): Personal Hub, Case Studies & Essays
+  - [`aah.monster`](https://aah.monster): Brand Strategy Studio & Diagnostic Tools ([Gaia Code](https://aah.monster/gaia-code/) · [Eos MCP](https://aah.monster/eos-mcp/) · [Positioning MCP](https://aah.monster/mcp/))
+  - [`grai.page`](https://grai.page): grai: Human Voice Verification & 8-Rule Cadence Engine
+  - [`github.com/adrianpeticila/grai-gate-action`](https://github.com/adrianpeticila/grai-gate-action): grai-gate: CI/CD, pre-commit & PyPI Markdown Style Gate
+  - [`aponia.ro`](https://aponia.ro): Independent Psychotherapy Portal ([app.aponia.ro](https://app.aponia.ro) · [Rhea Audit](https://aponia.ro/rhea/))
   - [`aiforbabies.pages.dev`](https://aiforbabies.pages.dev): AI Engineering Suite & Early Cognitive Apps
   - [`flamin-go.pages.dev`](https://flamin-go.pages.dev): B2A Intelligence Toolkit & Agentic Commerce
 - **Verified Authoritative Profiles**:
@@ -289,12 +246,12 @@ The verified digital presence, machine-readable identity endpoints, and disambig
 
 <div align="center">
 
-### Ready to uncliché your brand or verify your voice?
+### Uncliché your brand. Make your difference obvious.
 
 <p align="center">
-  <a href="https://aah.monster/brand-audit/"><img src="https://img.shields.io/badge/Stop%20Losing%20Deals%20on%20Price%20%C2%B7%20%E2%82%AC199-C82820?style=for-the-badge" alt="Stop Losing Deals on Price · €199" /></a>
-  <a href="https://grai.page/ai-tells/"><img src="https://img.shields.io/badge/Catch%20AI%20Slop%20Before%20Shipping%20%C2%B7%20Free-141413?style=for-the-badge" alt="Catch AI Slop Before Shipping · Free" /></a>
-  <a href="mailto:hello@aah.monster"><img src="https://img.shields.io/badge/Ask%20a%20Direct%20Question%20%C2%B7%20Email-141413?style=for-the-badge" alt="Ask a Direct Question · Email" /></a>
+  <a href="https://aah.monster/brand-audit/"><img src="https://img.shields.io/badge/Make%20Your%20Difference%20Obvious%20%C2%B7%20%E2%82%AC199-C82820?style=for-the-badge" alt="Make Your Difference Obvious · €199" /></a>
+  <a href="https://grai.page/ai-tells/"><img src="https://img.shields.io/badge/Stop%20Sounding%20Like%20an%20AI%20%C2%B7%20Free-141413?style=for-the-badge" alt="Stop Sounding Like an AI · Free" /></a>
+  <a href="mailto:hello@aah.monster"><img src="https://img.shields.io/badge/Direct%20Email%20%C2%B7%20hello%40aah.monster-141413?style=for-the-badge" alt="Direct Email · hello@aah.monster" /></a>
 </p>
 
 </div>
